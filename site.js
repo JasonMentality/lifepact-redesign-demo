@@ -1,0 +1,87 @@
+(() => {
+  const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+  const START = "#demo-assessment", R = "img/";
+  const GO = '<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
+  const I = {
+    bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>', heart: '<path d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 10c0 5.500-7 10-7 10z"/>',
+    flask: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>', leaf: '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14zM5 19l7-7"/>',
+    moon: '<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>', focus: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
+  };
+  const OBJ = { hormone: R + "obj-hormone.jpg", peptide: R + "obj-peptide.jpg", labs: R + "obj-labs.jpg", nmn: "a/nmn-elite.jpg" };
+  const obj = (k) => `<span class="obj${k === "nmn" ? " photo" : ""}"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
+  const PROJ = `<a class="tile proj" href="weight-loss.html"><span><span class="k">Weight loss projection</span>See how much weight <b>you could lose</b><small>Enter your weight and goal. See an estimated timeline.</small></span><svg class="curve" viewBox="-8 0 336 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 70 20, 110 66, 170 84 S 280 100, 320 102" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#fff"/><circle cx="170" cy="84" r="5" fill="#fff"/><circle cx="320" cy="102" r="5" fill="#fff"/></svg>${GO}</a>`;
+  const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "#demo-supplements";
+  const GOALS = {
+    all: { big: [["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL], ["Balance your", "hormones", "TRT for men, HRT for women", R + "kitchen.jpg", HO]],
+           small: [["Get more", "energy", "hormone", HO], ["Recover", "faster", "peptide", PE], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
+    men: { big: [["Optimize", "testosterone", "TRT guided by your labs", R + "men.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "man-walk.jpg", WL]],
+           small: [["Sharpen energy and", "focus", "hormone", HO], ["Recover and", "perform", "peptide", PE], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
+    women: { big: [["Balance your", "hormones", "HRT guided by your labs", R + "women.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "woman-walk.jpg", WL]],
+             small: [["Get more", "energy", "hormone", HO], ["Sleep", "better", "hormone", HO], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
+  };
+  const grid = $("#goalGrid");
+  if (grid) {
+    const render = (a) => {
+      const g = GOALS[a];
+      grid.innerHTML =
+        g.big.map(([l, b, s, img, to]) => `<a class="tile big" href="${to}"><img src="${img}" alt="" loading="lazy"><span>${l} <b>${b}</b><small>${s}</small></span>${GO}</a>`).join("") +
+        PROJ +
+        g.small.map(([l, b, k, to]) => `<a class="tile sm" href="${to}"><span>${l} <b>${b}</b></span>${obj(k)}${GO}</a>`).join("");
+    };
+    $$(".goals-head .seg button").forEach((b) => b.addEventListener("click", () => {
+      $$(".goals-head .seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      render(b.dataset.a);
+    }));
+    render(grid.dataset.a || "all");
+  }
+
+  const hIn = $("#hIn"), wIn = $("#wIn");
+  if (hIn && wIn) {
+    const bmi = () => {
+      const h = +hIn.value, w = +wIn.value, v = (703 * w) / (h * h);
+      $("#hOut").textContent = `${Math.floor(h / 12)}'${h % 12}"`;
+      $("#wOut").textContent = `${w} lb`;
+      $("#bmiVal").textContent = v.toFixed(1);
+      $("#bmiCat").textContent = v < 18.5 ? "Underweight" : v < 25 ? "Healthy range" : v < 30 ? "Overweight" : "Obesity range";
+      $("#bmiPin").style.left = Math.max(0, Math.min(100, ((v - 15) / 25) * 100)) + "%"; // scale runs 15 to 40
+    };
+    hIn.addEventListener("input", bmi); wIn.addEventListener("input", bmi); bmi();
+  }
+
+  $$("#range .seg button").forEach((b) => b.addEventListener("click", () => {
+    $$("#range .seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    const opt = b.dataset.r === "opt";
+    $("#range").classList.toggle("opt", opt);
+    $("#verdict").textContent = opt ? "Outside the optimal zone. Worth a closer look." : "Inside the standard range. “You're fine.”";
+  }));
+
+  // rotating top bar
+  const bar = $(".announce .rot");
+  if (bar) {
+    const msgs = ["Start with a free online assessment, reviewed by a licensed provider.", "HSA and FSA cards accepted.", "LegitScript Certified. Care led by licensed providers."];
+    let n = 0;
+    setInterval(() => { bar.style.opacity = 0; setTimeout(() => { n = (n + 1) % msgs.length; bar.textContent = msgs[n]; bar.style.opacity = 1; }, 350); }, 4500);
+  }
+
+  // sections fade in as they scroll into view
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!calm && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.06 });
+    $$("section > .wrap, .trust").forEach((el) => { el.classList.add("rv"); io.observe(el); });
+    setTimeout(() => $$(".rv").forEach((el) => el.classList.add("in")), 2500); // never leave anything hidden
+  }
+
+  // rails that overflow slide by themselves until someone touches them
+  if (!calm) $$(".rail").forEach((r) => {
+    let hold = false;
+    ["pointerdown", "pointerenter", "touchstart", "wheel"].forEach((ev) => r.addEventListener(ev, () => { hold = true; }, { passive: true }));
+    setInterval(() => {
+      if (hold || r.scrollWidth <= r.clientWidth + 10) return;
+      const step = (r.firstElementChild?.getBoundingClientRect().width || 280) + 14;
+      const end = r.scrollLeft + r.clientWidth >= r.scrollWidth - 10;
+      r.scrollTo({ left: end ? 0 : r.scrollLeft + step, behavior: "smooth" });
+    }, 4500);
+  });
+
+  $$(".planopt").forEach((b) => b.addEventListener("click", () => $$(".planopt").forEach((x) => x.setAttribute("aria-checked", x === b))));
+})();
