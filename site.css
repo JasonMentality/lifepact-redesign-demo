@@ -244,8 +244,10 @@
     .nav nav, .nav .right .login { display: none; }
     .nav .right { margin-left: auto; }
     .hero-card { grid-template-columns: 1fr; }
-    .hero-photo { min-height: 360px; order: 2; }
-    .hero-photo img { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%); mask-image: linear-gradient(to bottom, transparent 0, #000 22%); }
+    .hero-card { min-height: 0; }
+    .hero-photo { min-height: 0; height: clamp(250px, 74vw, 420px); order: -1; }
+    .hero-photo img { -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); }
+    .hero-copy { margin-top: -44px; padding-top: 0; gap: 16px; }
     .float.plan { display: none; }
     .steps, .pill-grid { grid-template-columns: 1fr 1fr; }
     .bmi-card, .labs, .duo { grid-template-columns: 1fr; }
@@ -259,6 +261,11 @@
     .tile.big { min-height: 200px; }
     .start { max-width: none; }
     .float.who { display: none; }
+    .hero-photo { height: clamp(230px, 64vw, 300px); }
+    .hero h1 { font-size: 2.2rem; }
+    .hero-copy .start { order: 2; padding: 14px; }
+    .hero-copy .start .q { display: none; }
+    .hero-copy p.sub { order: 3; font-size: 1rem; }
   }
 
   /* multi-page additions */
