@@ -461,7 +461,7 @@
   .hero { padding: 0; }
   .hero-full { position: relative; margin-top: -69px; min-height: min(calc(100svh - 40px), 880px); display: flex; align-items: flex-end; color: #fff; background: #000; overflow: hidden; }
   .hero.short .hero-full { min-height: min(calc(100svh - 120px), 700px); }
-  .hero-full > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 24%; }
+  .hero-full > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
   .hero-full::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.9) 0%, rgba(0,0,0,.5) 38%, rgba(0,0,0,.08) 66%, rgba(0,0,0,.5) 100%), linear-gradient(to right, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 60%); }
   .hero-full .wrap { position: relative; z-index: 1; width: 100%; padding-top: 130px; padding-bottom: clamp(28px, 5vw, 64px); }
   .hero-full .label { color: #fff; opacity: .9; }
