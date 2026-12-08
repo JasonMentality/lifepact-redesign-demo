@@ -7,93 +7,60 @@
 <title>Men | LifePact redesign draft</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="site.css" />
 </head>
 <body>
-<div class="announce"><span class="rot">Start with a free online assessment, reviewed by a licensed provider.</span><a href="#demo-assessment">Start now</a></div>
-<header>
+<div class="announce"><span class="rot">Start with a free online assessment, reviewed by a licensed provider.</span><a href="#demo-assessment">Find my plan</a></div>
+<header class="over">
   <div class="wrap nav">
     <a class="logo" href="index.html" aria-label="LifePact home"><img src="a/lifepact-wordmark.png" alt="LifePact" /></a>
     <nav aria-label="Main"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="#demo-supplements">Supplements</a><a href="men.html" aria-current="page">Men</a><a href="women.html">Women</a></nav>
-    <div class="right"><a class="login" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="btn btn-dark" href="#demo-assessment">Get started</a>
+    <div class="right"><a class="login" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="btn btn-lime" href="#demo-assessment">Find my plan</a>
       <details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sheet"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="#demo-supplements">Supplements</a><a href="men.html" aria-current="page">Men</a><a href="women.html">Women</a><a href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a></div></details>
     </div>
   </div>
 </header>
-<div class="hero"><div class="wrap">
-  <div class="hero-card dark">
-    <div class="hero-copy">
-      <span class="label" style="color:var(--sage-bright)">For men</span>
-      <h1>Strength, drive and energy <em class="ac">that last.</em></h1>
-      <p class="sub">Testosterone optimization, weight loss, peptides and advanced labs for men, built around your biology.</p>
-      <div class="start">
-        <p class="q">Answer a few questions. See which plan fits.</p>
-        <a class="btn btn-light" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="assure"><span><b>Free online assessment.</b> A licensed provider decides if treatment is right for you.</span></p>
-      </div>
-    </div>
-    <div class="hero-photo"><img src="img/men.jpg" alt="A man running across a city street" style="object-position:45% 34%" fetchpriority="high" /></div>
+<div class="hero short"><div class="hero-full">
+  <img src="img/men.jpg" alt="A man running across a city street" style="object-position:45% 34%" fetchpriority="high" />
+  <div class="wrap">
+    <span class="label">For men</span>
+    <h1>Strength, drive and energy <em class="ac">that last.</em></h1>
+    <p class="sub">Testosterone optimization, weight loss, peptides and advanced labs for men, built around your biology.</p>
+    <div class="cta"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="assure"><b>Free online assessment.</b> A licensed provider decides if treatment is right for you.</p></div>
   </div>
-</div></div><section id="goals"><div class="wrap">
-  <div class="goals-head">
-    <div><h2>What men come to us <em class="ac">for</em></h2><p class="lede">Pick what you want to work on. We'll show you where to begin.</p></div>
-    
-  </div>
-  <div class="goals" id="goalGrid" data-a="men"></div>
-</div></section><section id="treatments" ><div class="wrap">
-  <span class="label">Weight loss</span><h2 style="margin-top:10px">Explore our <em class="ac">treatments</em></h2>
-  <div class="rail wl" style="margin-top:26px"><div class="prod"><div class="ph"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$TBD</b>/mo</span></div>
-      <div class="bd"><h3>Semaglutide<sup>Rx</sup></h3><p class="cls">GLP-1 receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped by our pharmacy partner</li></ul>
-        <div class="acts"><a class="btn btn-dark" href="#demo-assessment">Get started</a><a class="btn btn-line" href="product-semaglutide.html">Learn more</a></div></div></div><div class="prod"><div class="ph"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$TBD</b>/mo</span></div>
-      <div class="bd"><h3>Tirzepatide<sup>Rx</sup></h3><p class="cls">Dual GLP-1 + GIP receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped by our pharmacy partner</li></ul>
-        <div class="acts"><a class="btn btn-dark" href="#demo-assessment">Get started</a><a class="btn btn-line" href="product-tirzepatide.html">Learn more</a></div></div></div><div class="prod help dark"><span class="label" style="color:var(--sage-bright)">Not sure which fits?</span><h3>Let your labs and a provider <em class="ac">decide.</em></h3><p>Answer a few questions. Your provider reviews your labs and history, then decides whether a GLP-1 medication or another approach is right for you.</p><a class="btn btn-light" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-  <p class="note" style="margin-top:14px">Compounded medications are not reviewed or approved by the FDA. Product images are illustrations; your pharmacy label may look different. Prescription treatment requires a licensed provider's approval.</p>
-</div></section><section id="treatments" style="padding-top:0"><div class="wrap">
-  <span class="label">Hormones</span><h2 style="margin-top:10px">Hormone treatments</h2>
-  <div class="rail wl" style="margin-top:26px"><div class="prod empty"><div class="ph">Product image<br>from the GenHealth catalog</div>
+</div></div><section class=""><div class="wrap split"><div class="photo"><img src="img/man-walk.jpg" alt="A man running, in black and white" loading="lazy" /></div><div><span class="label">Who it is for</span><h2 style="margin-top:10px">For men who feel <em class="ac">a step behind.</em></h2><p class="lede">Even within standard lab ranges, you may experience fatigue, low libido, poor sleep, or slow recovery. We look at why, then build a plan around it.</p><ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Testosterone optimization (TRT)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Weight loss and metabolic support</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Advanced peptide therapy</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Lifestyle, nutrition and supplement guidance</span></li></ul></div></div></section><section class="off"><div class="wrap"><span class="label">What treatment involves</span><h2 style="margin-top:10px">Start with labs, <em class="ac">not guesses.</em></h2><div class="pill-grid"><div class="pcard"><span class="n">01</span><h3>Advanced labs</h3><p>Comprehensive testing that reveals what your hormones, biomarkers and metabolic health are really telling you.</p></div><div class="pcard"><span class="n">02</span><h3>Provider consultation</h3><p>Meet with a licensed provider online to review your results and build a plan around your biology and long-term goals.</p></div><div class="pcard"><span class="n">03</span><h3>Your protocol</h3><p>TRT replaces declining testosterone. Your plan may also include peptides, supplements, nutrition and lifestyle support.</p></div><div class="pcard"><span class="n">04</span><h3>Ongoing optimization</h3><p>This isn't a one-and-done plan. We stay with you, monitoring your progress and fine-tuning your protocol.</p></div></div></div></section><section id="treatments" class="sand"><div class="wrap">
+  <span class="label">Treatments for men</span><h2 style="margin-top:10px">Explore our <em class="ac">treatments.</em></h2>
+  <div class="grid3" style="margin-top:26px"><div class="prod empty"><div class="ph">Product image<br>from the GenHealth catalog</div>
       <div class="bd"><h3>TRT product <span class="tbd">PLACEHOLDER</span></h3><p class="cls">Name, type and price load from the catalog</p>
-        <div class="acts"><a class="btn btn-dark" href="#demo-assessment">Get started</a><a class="btn btn-line" href="#">Learn more</a></div></div></div><div class="prod help dark"><span class="label" style="color:var(--sage-bright)">Not sure which fits?</span><h3>Let your labs and a provider <em class="ac">decide.</em></h3><p>Your provider reviews your labs and history, then builds a protocol around what your body actually needs.</p><a class="btn btn-light" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-  <p class="note" style="margin-top:14px">Product images are illustrations. Prescription treatment requires a licensed provider's approval.</p>
-</div></section><section id="labs" style="padding-top:0"><div class="wrap labs">
-  <div class="photo"><img src="img/labs.jpg" alt="Blood collection tubes in a rack" loading="lazy" /></div>
-  <div>
-    <span class="label">Advanced labs</span>
-    <h2 style="margin-top:10px">"Normal" isn't always <em class="ac">optimal.</em></h2>
-    <p class="lede">Standard labs only tell part of the story. Ours capture the nuance that often gets missed, so your plan starts from what your body is actually telling us.</p>
-    <div class="range" id="range">
-      <div class="top"><b>One marker, two ways to read it</b>
-        <div class="seg"><button aria-pressed="true" data-r="std">Standard range</button><button aria-pressed="false" data-r="opt">Optimal zone</button></div></div>
-      <div class="track"><div class="norm"></div><div class="optz"></div><div class="you">Your result</div></div>
-      <p class="verdict" id="verdict">Inside the standard range. "You're fine."</p>
-      <p class="note">Illustration only, not real lab values.</p>
-    </div>
-    <div class="tags"><span>Hormones</span><span>Thyroid function</span><span>Inflammation</span><span>Metabolic markers</span></div>
-  </div>
-</div></section><section class="stories"><div class="wrap">
-  <div class="goals-head" style="margin-bottom:0">
-    <div><span class="label">Our community</span><h2 style="margin-top:10px">Real stories, <em class="ac">real answers.</em></h2></div>
-    <div class="rating"><span class="stars" aria-hidden="true">☆☆☆☆☆</span><span>Reviews coming soon</span><span class="tbd">NEEDS REAL REVIEWS</span></div>
-  </div>
-  <div class="rail">
-    <div class="member"><div class="mh"><div class="av">C</div><div><b>Cindy, 42</b><small>LifePact member · photo with permission <span class="tbd">TBD</span></small></div></div><p>"I'm excited about LifePact. You're giving me much more to think about, and more knowledge than other companies that just say 'here's four recommendations, take these.' You explain the why, the science, the pros and cons. That helps."</p></div>
-    <div class="clip"><img src="a/t-doctor.jpg" alt="" loading="lazy" /><span>Our story</span></div>
-    <div class="member"><div class="mh"><div class="av">A</div><div><b>Anthony, 33</b><small>LifePact member · photo with permission <span class="tbd">TBD</span></small></div></div><p>"This process has been eye opening. You've created a client-centric, efficient process. Thank you for putting my mind at ease, as well as my wife's. Excited to do business with your team. Night and day difference."</p></div>
-    <div class="clip"><img src="a/t-nature.jpg" alt="" loading="lazy" /><span>Our philosophy</span></div>
-  </div>
-  <p class="note" style="margin-top:14px">Experiences are individual and results vary. Prescription treatment requires a licensed provider's approval.</p>
-</div></section><div style="height:clamp(56px,8vw,104px)"></div><section style="padding-top:0"><div class="wrap">
+        <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a></div></div></div><div class="prod"><div class="ph"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$TBD</b>/mo</span></div>
+      <div class="bd"><h3>Semaglutide<sup>Rx</sup></h3><p class="cls">GLP-1 receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped by our pharmacy partner</li></ul>
+        <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a><a class="btn btn-line" href="product-semaglutide.html">Learn more</a></div></div></div><div class="prod"><div class="ph"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$TBD</b>/mo</span></div>
+      <div class="bd"><h3>Tirzepatide<sup>Rx</sup></h3><p class="cls">Dual GLP-1 + GIP receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped by our pharmacy partner</li></ul>
+        <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a><a class="btn btn-line" href="product-tirzepatide.html">Learn more</a></div></div></div></div>
+  <p class="note" style="margin-top:14px">Compounded medications are not reviewed or approved by the FDA. Product images are illustrations; your pharmacy label may look different. Prescription treatment requires a licensed provider's approval.</p>
+</div></section><section class="d olive"><div class="wrap"><span class="label">What to expect</span><h2 style="margin-top:10px">Steady progress, <em class="ac">measured.</em></h2><div class="facts"><div class="fact"><b>7 to 12 business days</b><span>Typical time from intake to treatment.</span></div><div class="fact"><b>3 to 5 days</b><span>Lab results generally arrive after your blood draw.</span></div><div class="fact"><b>Long term</b><span>Some protocols like TRT are designed for long-term use. Your provider guides you based on your results, goals and how your body responds.</span></div></div><p class="note" style="margin-top:16px">Experiences are individual and results vary. Your provider sets expectations with you. <span class="tbd">OUTCOME WORDING FROM THE MEDICAL TEAM</span></p></div></section><section><div class="wrap"><h2 style="text-align:center">Questions, <em class="ac">answered.</em></h2><div class="faq"><details open><summary>What if my labs come back "normal"?</summary><p>"Normal" does not always mean "optimal." Even within standard ranges, you may experience fatigue, low libido, poor sleep, or slow recovery. LifePact focuses on functional health, helping you perform at your best.</p></details><details><summary>Do I have to stay on treatment forever?</summary><p>No. Some protocols like HRT are designed for long-term use, but peptides and other therapies are often used in cycles. Your provider will guide you based on your results, goals, and how your body responds.</p></details><details><summary>How are medications administered?</summary><p>Not all medications require injections. Options may include injections (SubQ or IM), oral tablets or capsules, topical creams or gels, and dissolvable troches (under the tongue).</p></details><details><summary>What if I'm already receiving treatment elsewhere?</summary><p>You may still join LifePact. The medical team will review your history and decide whether to continue, modify, or improve your protocol. You must not stop current treatment without medical clearance.</p></details><details><summary>Is LifePact covered by insurance?</summary><p>LifePact is a cash-pay service and does not bill insurance. Many services may qualify for HSA/FSA reimbursement, including blood work, provider consultations and prescribed medications. Check with your HSA/FSA provider for exact eligibility.</p></details></div><p style="text-align:center;margin-top:26px"><a class="more" href="faq.html">See all questions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></section><section class="cta-end"><div class="wrap">
   <div class="banner dark">
     <img src="img/group.jpg" alt="A grandmother baking with her granddaughter" loading="lazy" />
     <div class="in"><h2>Make the pact with your <em class="ac">future self.</em></h2><p>The best version of you isn't out of reach. It just needs the right plan.</p>
-      <div class="btns"><a class="btn btn-light" href="#demo-assessment">Start my free assessment</a><a class="btn btn-ghost" href="#treatments">Browse treatments</a></div></div>
+      <div class="btns"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
   </div>
-</div></section><section style="padding-top:0"><div class="wrap"><h2 style="text-align:center">Frequently asked questions</h2><div class="faq"><details open><summary>How long does the full process take?</summary><p>Typically 7 to 12 business days from intake to treatment. Lab results generally take 3 to 5 days after your blood draw.</p></details><details><summary>What if my labs come back "normal"?</summary><p>"Normal" does not always mean "optimal." Even within standard ranges, you may experience fatigue, low libido, poor sleep, or slow recovery. LifePact focuses on functional health, helping you perform at your best.</p></details><details><summary>What if I'm already receiving treatment elsewhere?</summary><p>You may still join LifePact. The medical team will review your history and decide whether to continue, modify, or improve your protocol. You must not stop current treatment without medical clearance.</p></details><details><summary>Is LifePact covered by insurance?</summary><p>LifePact is a cash-pay service and does not bill insurance. Many services may qualify for HSA/FSA reimbursement, including blood work, provider consultations and prescribed medications. Check with your HSA/FSA provider for exact eligibility.</p></details></div></div></section>
+</div></section>
 <footer><div class="wrap">
+  <div class="signup">
+    <div><span class="label">Not ready yet?</span><h3>Get LifePact updates by email or text.</h3><p>New research, new treatments and the occasional reminder. No pressure.</p></div>
+    <form class="sform" novalidate>
+      <input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" />
+      <input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" />
+      <button class="btn btn-white" type="submit">Keep me posted</button>
+      <p class="note">Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING AND DESTINATION FROM LIFEPACT</span></p>
+    </form>
+  </div>
   <div class="fgrid">
     <div><img class="flogo" src="a/lifepact-wordmark.png" alt="LifePact" /><p style="max-width:34ch">Personalized care that hears you, supports you, and evolves with you.</p><span class="seal-f">LegitScript Certified</span></div>
-    <div><h4>Treatments</h4><ul><li>Weight loss</li><li>Hormone optimization</li><li>Peptide therapy</li><li>Advanced labs</li><li>NMN Elite</li></ul></div>
-    <div><h4>Learn</h4><ul><li>How it works</li><li>About</li><li>Blog</li><li>FAQ</li></ul></div>
+    <div><h4>Treatments</h4><ul><li><a href="weight-loss.html">Weight loss</a></li><li><a href="hormones.html">Hormone optimization</a></li><li><a href="peptides.html">Peptide therapy</a></li><li><a href="labs.html">Advanced labs</a></li><li><a href="#demo-supplements">NMN Elite</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="men.html">For men</a></li><li><a href="women.html">For women</a></li><li><a href="#demo-blog">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
     <div><h4>Support</h4><ul><li>Client portal</li><li>(202) 773-7744</li><li>info@lifepacthealth.com</li><li>Privacy Policy</li><li>Terms</li></ul></div>
   </div>
   <div class="fbig">

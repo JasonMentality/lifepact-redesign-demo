@@ -22,7 +22,7 @@
       if(p===cur){window.scrollTo(0,0);return}
       try{location.hash=p==="index"?"home":p}catch(x){}
       load(p);}
-    else if(h.indexOf("#demo-")===0){e.preventDefault();toast(h==="#demo-assessment"?"On the real site this opens the online assessment. It is not part of this demo.":"On the real site this opens the supplements page. It is not part of this demo.");}
+    else if(h.indexOf("#demo-")===0){e.preventDefault();toast(h==="#demo-assessment"?"On the real site this opens the online assessment. It is not part of this demo.":(h==="#demo-blog"?"On the real site this opens the blog. It is not part of this demo.":"On the real site this opens the supplements page. It is not part of this demo."));}
     else if(h.charAt(0)==="#"){e.preventDefault();var t=h.length>1&&document.getElementById(h.slice(1));if(t)t.scrollIntoView({behavior:"smooth"});}
   });
   window.addEventListener("hashchange",function(){var p=name(location.hash);if(p==="home")p="index";if(p!==cur&&/^[a-z0-9-]+$/.test(p))load(p)});

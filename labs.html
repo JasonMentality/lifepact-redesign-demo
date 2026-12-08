@@ -7,36 +7,31 @@
 <title>Advanced labs | LifePact redesign draft</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="site.css" />
 </head>
 <body>
-<div class="announce"><span class="rot">Start with a free online assessment, reviewed by a licensed provider.</span><a href="#demo-assessment">Start now</a></div>
-<header>
+<div class="announce"><span class="rot">Start with a free online assessment, reviewed by a licensed provider.</span><a href="#demo-assessment">Find my plan</a></div>
+<header class="over">
   <div class="wrap nav">
     <a class="logo" href="index.html" aria-label="LifePact home"><img src="a/lifepact-wordmark.png" alt="LifePact" /></a>
     <nav aria-label="Main"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html" aria-current="page">Labs</a><a href="#demo-supplements">Supplements</a><a href="men.html">Men</a><a href="women.html">Women</a></nav>
-    <div class="right"><a class="login" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="btn btn-dark" href="#demo-assessment">Get started</a>
+    <div class="right"><a class="login" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="btn btn-lime" href="#demo-assessment">Find my plan</a>
       <details class="menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="sheet"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html" aria-current="page">Labs</a><a href="#demo-supplements">Supplements</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a></div></details>
     </div>
   </div>
 </header>
-<div class="hero"><div class="wrap">
-  <div class="hero-card dark">
-    <div class="hero-copy">
-      <span class="label" style="color:var(--sage-bright)">Advanced labs</span>
-      <h1>Standard labs only tell <em class="ac">part of the story.</em></h1>
-      <p class="sub">Comprehensive diagnostics that capture the nuance that often gets missed, from hormones and thyroid function to inflammation and metabolic markers.</p>
-      <div class="start">
-        <p class="q">Start with your numbers.</p>
-        <a class="btn btn-light" href="#demo-assessment">Get my labs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p class="assure"><span><b>Free online assessment.</b> A licensed provider decides if treatment is right for you.</span></p>
-      </div>
-    </div>
-    <div class="hero-photo"><img src="img/labs.jpg" alt="Blood collection tubes in a rack" style="object-position:50% 60%" fetchpriority="high" /></div>
+<div class="hero short"><div class="hero-full">
+  <img src="img/svc-labs.jpg" alt="Laboratory glassware in low light" style="object-position:50% 50%" fetchpriority="high" />
+  <div class="wrap">
+    <span class="label">Advanced labs</span>
+    <h1>Standard labs only tell <em class="ac">part of the story.</em></h1>
+    <p class="sub">Comprehensive diagnostics that capture the nuance that often gets missed, from hormones and thyroid function to inflammation and metabolic markers.</p>
+    <div class="cta"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="assure"><b>Free online assessment.</b> A licensed provider decides if treatment is right for you.</p></div>
   </div>
-</div></div><section><div class="wrap"><span class="label">What to expect</span><h2 style="margin-top:10px">Clear timing, <em class="ac">no guesswork.</em></h2><div class="facts"><div class="fact"><b>3 to 5 days</b><span>Lab results generally arrive after your blood draw.</span></div><div class="fact"><b>7 to 12 business days</b><span>Typical time from intake to treatment.</span></div><div class="fact"><b>60 to 90 days</b><span>Recent blood work in this window may be usable if it includes the needed markers.</span></div></div></div></section><section id="labs" style="padding-top:0"><div class="wrap labs">
-  <div class="photo"><img src="img/labs.jpg" alt="Blood collection tubes in a rack" loading="lazy" /></div>
+</div></div><section id="labs"><div class="wrap labs">
+  <div class="photo"><img src="img/tubes.jpg" alt="A row of glass test tubes" loading="lazy" /></div>
   <div>
     <span class="label">Advanced labs</span>
     <h2 style="margin-top:10px">"Normal" isn't always <em class="ac">optimal.</em></h2>
@@ -50,32 +45,27 @@
     </div>
     <div class="tags"><span>Hormones</span><span>Thyroid function</span><span>Inflammation</span><span>Metabolic markers</span></div>
   </div>
-</div></section><section class="how" id="how"><div class="wrap">
-  <span class="label">How LifePact works</span>
-  <h2 style="margin-top:10px">Four steps. <em class="ac">One plan that's yours.</em></h2>
-  <div class="steps">
-    <div class="step"><span class="label">Step 1</span><h3>Take the online assessment</h3><p>A short intake about your goals, your history and how you feel day to day.</p>
-      <div class="mock"><div style="display:flex;justify-content:space-between;color:var(--muted)"><span>1 of 4</span><span>Assessment</span></div><div class="bar"><i></i></div><b>What brings you to LifePact?</b><div class="opt on">Lose weight</div><div class="opt">More energy</div><div class="opt">Balance hormones</div></div></div>
-    <div class="step"><span class="label">Step 2</span><h3>Get advanced labs</h3><p>Comprehensive testing shows what your hormones, biomarkers and metabolic health are really telling you.</p>
-      <div class="mock"><b>Your panel</b><div class="row"><span>Hormones</span><span>Included</span></div><div class="row"><span>Thyroid</span><span>Included</span></div><div class="row"><span>Inflammation</span><span>Included</span></div><div class="row"><span>Metabolic</span><span>Included</span></div></div></div>
-    <div class="step"><span class="label">Step 3</span><h3>Meet your provider</h3><p>A licensed provider reviews your results with you online and builds a plan around your biology.</p>
-      <div class="mock"><div class="msg">Your results are in. Let's walk through them together.</div><div class="msg me">Thanks. When can we talk?</div><div class="msg">I have time tomorrow morning.</div></div></div>
-    <div class="step"><span class="label">Step 4</span><h3>Start, then keep improving</h3><p>Your protocol ships to your door. We monitor your progress and fine-tune it over time.</p>
-      <div class="mock"><div class="ship"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg><span><b>Your protocol is on its way</b><br><span style="color:var(--muted)">Shipped by our pharmacy partner</span></span></div><div class="row"><span>Next check-in</span><span>Scheduled</span></div><div class="row"><span>Refill</span><span>On track</span></div></div></div>
-  </div>
-  <p class="note" style="margin-top:14px">Screens are illustrations. Prescription treatment requires a licensed provider's approval.</p>
-</div></section><div style="height:clamp(56px,8vw,104px)"></div><section style="padding-top:0"><div class="wrap">
+</div></section><section class="off"><div class="wrap"><span class="label">What testing involves</span><h2 style="margin-top:10px">From blood draw to <em class="ac">a plan.</em></h2><div class="pill-grid"><div class="pcard"><span class="n">01</span><h3>Your panel</h3><p>Hormones, thyroid function, inflammation and metabolic markers, read together.</p></div><div class="pcard"><span class="n">02</span><h3>Results in days</h3><p>Lab results generally take 3 to 5 days after your blood draw.</p></div><div class="pcard"><span class="n">03</span><h3>Provider consultation</h3><p>Meet with a licensed provider online to review your results and build a plan around your biology and long-term goals.</p></div><div class="pcard"><span class="n">04</span><h3>Bring recent labs</h3><p>Results from the past 60 to 90 days may be usable if they include all the needed markers. Your provider confirms.</p></div></div></div></section><section class="d olive"><div class="wrap"><span class="label">What to expect</span><h2 style="margin-top:10px">Clear timing, <em class="ac">no guesswork.</em></h2><div class="facts"><div class="fact"><b>3 to 5 days</b><span>Lab results generally arrive after your blood draw.</span></div><div class="fact"><b>7 to 12 business days</b><span>Typical time from intake to treatment.</span></div><div class="fact"><b>60 to 90 days</b><span>Recent blood work in this window may be usable if it includes the needed markers.</span></div></div><p class="note" style="margin-top:16px">Experiences are individual and results vary. Your provider sets expectations with you. <span class="tbd">OUTCOME WORDING FROM THE MEDICAL TEAM</span></p></div></section><section><div class="wrap"><h2 style="text-align:center">Questions, <em class="ac">answered.</em></h2><div class="faq"><details open><summary>What if my labs come back "normal"?</summary><p>"Normal" does not always mean "optimal." Even within standard ranges, you may experience fatigue, low libido, poor sleep, or slow recovery. LifePact focuses on functional health, helping you perform at your best.</p></details><details><summary>What's the difference between 'normal' and 'optimal'?</summary><p>Normal is based on broad averages used in conventional medicine. Optimal is based on performance, energy, aging, and personal wellness.</p></details><details><summary>Can I use recent blood work instead of getting new labs?</summary><p>Yes. If the results are from the past 60 to 90 days and include all necessary markers, your provider will confirm whether additional testing is needed.</p></details><details><summary>How long does the full process take?</summary><p>Typically 7 to 12 business days from intake to treatment. Lab results generally take 3 to 5 days after your blood draw.</p></details><details><summary>Is LifePact covered by insurance?</summary><p>LifePact is a cash-pay service and does not bill insurance. Many services may qualify for HSA/FSA reimbursement, including blood work, provider consultations and prescribed medications. Check with your HSA/FSA provider for exact eligibility.</p></details></div><p style="text-align:center;margin-top:26px"><a class="more" href="faq.html">See all questions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div></section><section class="cta-end"><div class="wrap">
   <div class="banner dark">
     <img src="img/group.jpg" alt="A grandmother baking with her granddaughter" loading="lazy" />
     <div class="in"><h2>Make the pact with your <em class="ac">future self.</em></h2><p>The best version of you isn't out of reach. It just needs the right plan.</p>
-      <div class="btns"><a class="btn btn-light" href="#demo-assessment">Start my free assessment</a><a class="btn btn-ghost" href="#treatments">Browse treatments</a></div></div>
+      <div class="btns"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
   </div>
-</div></section><section style="padding-top:0"><div class="wrap"><h2 style="text-align:center">Frequently asked questions</h2><div class="faq"><details open><summary>What if my labs come back "normal"?</summary><p>"Normal" does not always mean "optimal." Even within standard ranges, you may experience fatigue, low libido, poor sleep, or slow recovery. LifePact focuses on functional health, helping you perform at your best.</p></details><details><summary>Can I use recent blood work instead of getting new labs?</summary><p>Yes. If the results are from the past 60 to 90 days and include all necessary markers, your provider will confirm whether additional testing is needed.</p></details><details><summary>How long does the full process take?</summary><p>Typically 7 to 12 business days from intake to treatment. Lab results generally take 3 to 5 days after your blood draw.</p></details><details><summary>Is LifePact covered by insurance?</summary><p>LifePact is a cash-pay service and does not bill insurance. Many services may qualify for HSA/FSA reimbursement, including blood work, provider consultations and prescribed medications. Check with your HSA/FSA provider for exact eligibility.</p></details></div></div></section>
+</div></section>
 <footer><div class="wrap">
+  <div class="signup">
+    <div><span class="label">Not ready yet?</span><h3>Get LifePact updates by email or text.</h3><p>New research, new treatments and the occasional reminder. No pressure.</p></div>
+    <form class="sform" novalidate>
+      <input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" />
+      <input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" />
+      <button class="btn btn-white" type="submit">Keep me posted</button>
+      <p class="note">Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING AND DESTINATION FROM LIFEPACT</span></p>
+    </form>
+  </div>
   <div class="fgrid">
     <div><img class="flogo" src="a/lifepact-wordmark.png" alt="LifePact" /><p style="max-width:34ch">Personalized care that hears you, supports you, and evolves with you.</p><span class="seal-f">LegitScript Certified</span></div>
-    <div><h4>Treatments</h4><ul><li>Weight loss</li><li>Hormone optimization</li><li>Peptide therapy</li><li>Advanced labs</li><li>NMN Elite</li></ul></div>
-    <div><h4>Learn</h4><ul><li>How it works</li><li>About</li><li>Blog</li><li>FAQ</li></ul></div>
+    <div><h4>Treatments</h4><ul><li><a href="weight-loss.html">Weight loss</a></li><li><a href="hormones.html">Hormone optimization</a></li><li><a href="peptides.html">Peptide therapy</a></li><li><a href="labs.html">Advanced labs</a></li><li><a href="#demo-supplements">NMN Elite</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="men.html">For men</a></li><li><a href="women.html">For women</a></li><li><a href="#demo-blog">Blog</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
     <div><h4>Support</h4><ul><li>Client portal</li><li>(202) 773-7744</li><li>info@lifepacthealth.com</li><li>Privacy Policy</li><li>Terms</li></ul></div>
   </div>
   <div class="fbig">

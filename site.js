@@ -7,17 +7,17 @@
     flask: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>', leaf: '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14zM5 19l7-7"/>',
     moon: '<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>', focus: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
   };
-  const OBJ = { hormone: R + "obj-hormone.jpg", peptide: R + "obj-peptide.jpg", labs: R + "obj-labs.jpg", nmn: R + "nmn-stone.jpg" };
-  const obj = (k) => `<span class="obj${k === "nmn" ? " photo" : ""}"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
+  const OBJ = { hormone: R + "svc-hormone.jpg", peptide: R + "swim.jpg", labs: R + "svc-labs.jpg", nmn: R + "nmn-stone.jpg", sleep: R + "skin.jpg" };
+  const obj = (k) => `<span class="obj photo"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
   const PROJ = `<a class="tile proj" href="weight-loss.html"><span><span class="k">Weight loss projection</span>See how much weight <b>you could lose</b><small>Enter your weight and goal. See an estimated timeline.</small></span><svg class="curve" viewBox="-8 0 336 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 70 20, 110 66, 170 84 S 280 100, 320 102" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#fff"/><circle cx="170" cy="84" r="5" fill="#fff"/><circle cx="320" cy="102" r="5" fill="#fff"/></svg>${GO}</a>`;
   const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "#demo-supplements";
   const GOALS = {
     all: { big: [["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL], ["Balance your", "hormones", "TRT for men, HRT for women", R + "kitchen.jpg", HO]],
            small: [["Get more", "energy", "hormone", HO], ["Recover", "faster", "peptide", PE], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
-    men: { big: [["Optimize", "testosterone", "TRT guided by your labs", R + "men.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "man-walk.jpg", WL]],
+    men: { big: [["Optimize", "testosterone", "TRT guided by your labs", R + "man-walk.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "gym.jpg", WL]],
            small: [["Sharpen energy and", "focus", "hormone", HO], ["Recover and", "perform", "peptide", PE], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
-    women: { big: [["Balance your", "hormones", "HRT guided by your labs", R + "women.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL]],
-             small: [["Get more", "energy", "hormone", HO], ["Sleep", "better", "hormone", HO], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
+    women: { big: [["Balance your", "hormones", "HRT guided by your labs", R + "face.jpg", HO], ["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL]],
+             small: [["Get more", "energy", "hormone", HO], ["Sleep", "better", "sleep", HO], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
   };
   const grid = $("#goalGrid");
   if (grid) {
@@ -82,6 +82,28 @@
       r.scrollTo({ left: end ? 0 : r.scrollLeft + step, behavior: "smooth" });
     }, 4500);
   });
+
+  // header: clear over the hero, solid once the page scrolls or the phone menu opens
+  const hd = $("header.over");
+  if (hd) {
+    const set = () => hd.classList.toggle("solid", scrollY > 30 || !!$(".menu[open]"));
+    addEventListener("scroll", set, { passive: true }); $(".menu")?.addEventListener("toggle", set); set();
+  }
+
+  // "it is all connected": hover or tap a circle
+  const CONN = {
+    hormones: ["Hormones", "Hormones carry signals for energy, mood, sleep and strength. Our labs read them alongside everything else, not on their own."],
+    metabolism: ["Metabolism", "How your body turns food into energy. It is shaped by your hormones and blood sugar, not by calories alone."],
+    inflammation: ["Inflammation", "Inflammation markers add context that a standard panel can miss. We read them next to your hormones and metabolic markers."],
+    sugar: ["Blood sugar", "Blood sugar and insulin markers show how your body handles energy, which ties back to weight, hormones and recovery."],
+  };
+  $$(".venn button").forEach((b) => {
+    const on = () => { $$(".venn button").forEach((x) => x.setAttribute("aria-pressed", x === b)); $("#connT").textContent = CONN[b.dataset.k][0]; $("#connP").textContent = CONN[b.dataset.k][1]; };
+    ["click", "mouseenter", "focus"].forEach((ev) => b.addEventListener(ev, on));
+  });
+
+  // footer sign-up is a placeholder: nothing is sent
+  $$(".sform").forEach((f) => f.addEventListener("submit", (e) => { e.preventDefault(); f.querySelector(".note").textContent = "Thanks. This is a draft, so nothing was sent or saved."; }));
 
   $$(".planopt").forEach((b) => b.addEventListener("click", () => $$(".planopt").forEach((x) => x.setAttribute("aria-checked", x === b))));
 })();
