@@ -7,7 +7,7 @@
     flask: '<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/>', leaf: '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14zM5 19l7-7"/>',
     moon: '<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>', focus: '<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>',
   };
-  const OBJ = { hormone: R + "svc-hormone.jpg", peptide: R + "swim.jpg", labs: R + "svc-labs.jpg", nmn: R + "nmn-stone.jpg", sleep: R + "skin.jpg" };
+  const OBJ = { hormone: R + "svc-hormone.jpg", peptide: R + "swim.jpg", labs: R + "bloodwork.jpg", nmn: R + "nmn-stone.jpg", sleep: R + "skin.jpg" };
   const obj = (k) => `<span class="obj photo"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
   const PROJ = `<a class="tile proj" href="weight-loss.html"><span><span class="k">Weight loss projection</span>See how much weight <b>you could lose</b><small>Enter your weight and goal. See an estimated timeline.</small></span><svg class="curve" viewBox="-8 0 336 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 70 20, 110 66, 170 84 S 280 100, 320 102" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#fff"/><circle cx="170" cy="84" r="5" fill="#fff"/><circle cx="320" cy="102" r="5" fill="#fff"/></svg>${GO}</a>`;
   const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "#demo-supplements";
@@ -104,6 +104,8 @@
 
   // footer sign-up is a placeholder: nothing is sent
   $$(".sform").forEach((f) => f.addEventListener("submit", (e) => { e.preventDefault(); f.querySelector(".note").textContent = "Thanks. This is a draft, so nothing was sent or saved."; }));
+
+  $$("video[autoplay]").forEach((v) => { v.muted = true; v.play().catch(() => {}); });
 
   $$(".planopt").forEach((b) => b.addEventListener("click", () => $$(".planopt").forEach((x) => x.setAttribute("aria-checked", x === b))));
 })();

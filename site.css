@@ -505,7 +505,10 @@
   .serve .w3 { grid-column: span 3; min-height: 470px; } .serve .w2 { grid-column: span 2; min-height: 340px; }
   .serve .w3 h3 { font-size: 1.7rem; } .serve .w2 h3 { font-size: 1.25rem; }
   .serve .aud p { font-size: .93rem; color: #ecebe6; }
-  .serve img[src*="work.jpg"] { object-position: 30% 60%; } .serve img[src*="perform.jpg"] { object-position: 50% 40%; } .serve img[src*="woman-walk.jpg"] { object-position: 50% 30%; }
+  .serve img[src*="work.jpg"] { object-position: 30% 60%; } .serve img[src*="perform.jpg"] { object-position: 50% 40%; } .serve img[src*="parents.jpg"] { object-position: 50% 28%; }
+  .split .photo video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .split .photo.tall { aspect-ratio: 4/5; max-height: 620px; justify-self: center; width: min(100%, 500px); }
+  .tile .obj.photo img[src*="bloodwork"] { object-position: 40% 35%; }
   /* blog */
   .post { background: #fff; overflow: hidden; display: flex; flex-direction: column; transition: transform .2s ease, box-shadow .2s ease; }
   .post:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -18px rgba(20,24,15,.28); }
