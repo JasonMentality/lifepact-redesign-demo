@@ -405,6 +405,9 @@
     .tile.proj { grid-column: auto; font-size: 1.3rem; }
     .tile.proj .curve { display: none; }
     .aud { min-height: 580px; }
+    .steps { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--pad) * -1); margin-right: calc(var(--pad) * -1); padding: 0 var(--pad) 6px; scroll-padding-left: var(--pad); }
+    .steps::-webkit-scrollbar { display: none; }
+    .step { flex: 0 0 82%; scroll-snap-align: start; }
     .fbig { display: block; min-height: 0; }
     .fbig .badges { max-width: none; }
     .fbig .badges li { white-space: nowrap; }
