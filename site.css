@@ -406,9 +406,6 @@
     .tile.proj { grid-column: auto; font-size: 1.3rem; }
     .tile.proj .curve { display: none; }
     .aud { min-height: 580px; }
-    .steps { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--pad) * -1); margin-right: calc(var(--pad) * -1); padding: 0 var(--pad) 6px; scroll-padding-left: var(--pad); }
-    .steps::-webkit-scrollbar { display: none; }
-    .step { flex: 0 0 82%; scroll-snap-align: start; }
     .fbig { display: block; min-height: 0; }
     .fbig .badges { max-width: none; }
     .fbig .badges li { white-space: nowrap; }
@@ -454,7 +451,7 @@
   header { transition: background .25s, color .25s, border-color .25s; }
   header.over:not(.solid) { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; color: #fff; }
   header.over:not(.solid) .logo img { filter: brightness(0) invert(1); }
-  header.over:not(.solid) .nav nav a:hover, header.over:not(.solid) .nav nav a[aria-current] { color: var(--lime); }
+  header.over:not(.solid) .nav nav a:hover, header.over:not(.solid) .nav nav a[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
   header.over:not(.solid) .menu summary { border-color: rgba(255,255,255,.55); }
   .menu .sheet { color: var(--ink); }
   /* hero: full-screen photo */
@@ -481,8 +478,8 @@
   .venn .c3 { left: 0; bottom: 0; align-items: flex-end; justify-content: flex-start; text-align: left; }
   .venn .c4 { right: 0; bottom: 0; align-items: flex-end; justify-content: flex-end; text-align: right; }
   .venn button:hover, .venn button:focus-visible { background: rgba(255,255,255,.18); transform: scale(1.02); }
-  .venn button[aria-pressed="true"] { background: var(--lime); border-color: var(--lime); color: #000; transform: scale(1.03); }
-  .venn .you { position: absolute; left: 50%; top: 50%; width: 25%; height: 25%; transform: translate(-50%, -50%); border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: clamp(.9rem, 1.9vw, 1.35rem); z-index: 2; pointer-events: none; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  .venn button[aria-pressed="true"] { background: #f2f0ef; border-color: #f2f0ef; color: #000; transform: scale(1.03); }
+  .venn .you { position: absolute; left: 50%; top: 50%; width: 25%; height: 25%; transform: translate(-50%, -50%); border-radius: 50%; background: var(--lime); color: #000; display: grid; place-items: center; font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: clamp(.9rem, 1.9vw, 1.35rem); z-index: 2; pointer-events: none; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
   .conn .detail { border: 1px solid rgba(255,255,255,.24); background: rgba(0,0,0,.14); border-radius: var(--r); padding: 22px 24px; max-width: 520px; }
   .conn .detail b { font-size: 1.15rem; }
   .conn .detail p { color: #ecebe6; margin: 6px 0 14px; min-height: 4.5em; }
@@ -516,7 +513,8 @@
   .post .bd { padding: 20px; display: grid; gap: 8px; }
   .post h3 { font-size: 1.12rem; letter-spacing: -0.02em; line-height: 1.2; }
   .post p { font-size: .9rem; color: var(--muted); }
-  section.cta-end { padding: clamp(40px, 6vw, 72px) 0; }
+  .subhead { margin: clamp(40px, 6vw, 64px) 0 22px; }
+  .subhead h3 { font-size: clamp(1.2rem, 2.2vw, 1.6rem); max-width: 34ch; margin-top: 10px; letter-spacing: -0.02em; line-height: 1.2; }
   /* footer sign-up */
   .signup { display: grid; grid-template-columns: 1fr 1.25fr; gap: 30px; align-items: center; padding-bottom: 40px; margin-bottom: 44px; border-bottom: 1px solid #242424; }
   .signup h3 { color: #fff; font-size: 1.5rem; margin: 8px 0 6px; }
