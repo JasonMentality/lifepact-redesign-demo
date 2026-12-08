@@ -543,8 +543,12 @@
     .hero-full .cta .btn { width: 100%; }
     .hero-full .assure { max-width: none; }
     .grid3, .tgrid { grid-template-columns: 1fr; }
-    .serve .w3, .serve .w2 { grid-column: 1 / -1; }
-    .serve .w3 { min-height: 420px; } .serve .w2 { min-height: 300px; }
+    /* phone: the four steps and who-we-serve swipe sideways to keep the page short */
+    .steps, .serve { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--pad) * -1); margin-right: calc(var(--pad) * -1); padding: 0 var(--pad) 6px; scroll-padding-left: var(--pad); }
+    .steps::-webkit-scrollbar, .serve::-webkit-scrollbar { display: none; }
+    .step { flex: 0 0 82%; scroll-snap-align: start; }
+    .serve .aud { flex: 0 0 80%; scroll-snap-align: start; min-height: 400px; }
+    .serve .w3 h3, .serve .w2 h3 { font-size: 1.4rem; }
     .sform { grid-template-columns: 1fr; }
     .pgoals { grid-template-columns: 1fr; }
     .member, .clip { min-height: 0; } .clip { aspect-ratio: 4/3; }
