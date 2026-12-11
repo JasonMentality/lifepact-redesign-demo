@@ -568,6 +568,10 @@
   .tile.proj.pep .go { color: #fff; }
   .calc .bmi-mini { background: #14160f; border: 1px solid rgba(255,255,255,.16); }
   .calc .split { align-items: center; }
+  .facts.four { grid-template-columns: repeat(4, 1fr); }
+  .facts.four .fact b { font-size: 1.2rem; line-height: 1.25; display: block; margin-bottom: 8px; }
+  @media (max-width: 960px) { .facts.four { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) { .facts.four { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--pad) * -1); margin-right: calc(var(--pad) * -1); padding: 0 var(--pad) 6px; scroll-padding-left: var(--pad); } .facts.four::-webkit-scrollbar { display: none; } .facts.four .fact { flex: 0 0 74%; scroll-snap-align: start; } }
   /* membership */
   .nav nav a, .nav .login { white-space: nowrap; }
   @media (max-width: 1160px) { .nav { gap: 16px; } .nav nav { gap: 15px; font-size: .86rem; } }
