@@ -9,7 +9,7 @@
   };
   const OBJ = { hormone: R + "svc-hormone.jpg", peptide: R + "swim.jpg", labs: R + "bloodwork.jpg", nmn: R + "nmn-stone.jpg", sleep: R + "skin.jpg" };
   const obj = (k) => `<span class="obj photo"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
-  const PROJ = `<a class="tile proj" href="weight-loss.html"><span><span class="k">Weight loss projection</span>See how much weight <b>you could lose</b><small>Enter your weight and goal. See an estimated timeline.</small></span><svg class="curve" viewBox="-8 0 336 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 C 70 20, 110 66, 170 84 S 280 100, 320 102" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="14" r="5" fill="#fff"/><circle cx="170" cy="84" r="5" fill="#fff"/><circle cx="320" cy="102" r="5" fill="#fff"/></svg>${GO}</a>`;
+  const PROJ = `<a class="tile proj pep" href="peptides.html"><span><span class="k">Featured peptides</span>Peptide therapy that works as hard as <b>you do</b><small>Support fat loss, improve sleep, strengthen immunity and accelerate recovery.</small></span>${GO}</a>`;
   const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "#demo-supplements";
   const GOALS = {
     all: { big: [["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL], ["Balance your", "hormones", "TRT for men, HRT for women", R + "kitchen.jpg", HO]],

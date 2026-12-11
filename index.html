@@ -69,33 +69,30 @@
     <div class="prod"><div class="ph"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$TBD</b>/mo</span></div>
       <div class="bd"><h3>Tirzepatide<sup>Rx</sup></h3><p class="cls">Dual GLP-1 + GIP receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped by our pharmacy partner</li></ul>
         <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a><a class="btn btn-line" href="product-tirzepatide.html">Learn more</a></div></div></div>
-    <div class="bmi-mini dark">
-      <span class="label">30 second BMI check</span>
-      <h3>Know your number.</h3><p class="lead">Slide in your height and weight. A provider looks at your BMI together with your labs and health history.</p>
-      <div class="bmi-num"><b id="bmiVal">28.9</b><span id="bmiCat">Overweight</span></div>
-      <div class="scale"><i id="bmiPin"></i></div>
-      <div class="scale-l"><span>Under 18.5</span><span>18.5 to 24.9</span><span>25 to 29.9</span><span>30 and over</span></div>
-      <div class="field"><label>Height <b id="hOut">5'9"</b></label><input type="range" id="hIn" min="56" max="80" value="69" aria-label="Height" /></div>
-      <div class="field"><label>Weight <b id="wOut">196 lb</b></label><input type="range" id="wIn" min="90" max="400" value="196" aria-label="Weight" /></div>
-      <a class="more" href="weight-loss.html">Open the full BMI tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <p class="note">BMI is a screening estimate, not a diagnosis. A licensed provider decides whether treatment is appropriate.</p>
-    </div>
+    <div class="prod help dark"><span class="label" style="color:var(--sage-bright)">Not sure which fits?</span><h3>Let your labs and a provider <em class="ac">decide.</em></h3><p>A short assessment and a licensed provider's review decide whether GLP-1 treatment is right for you.</p><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
   <p class="note" style="margin-top:14px">Compounded medications are not reviewed or approved by the FDA. Product images are illustrations; your pharmacy label may look different. Prices load from the catalog.</p>
 </div></section>
 
-<section class="d black" id="peptides"><div class="wrap split">
+<section class="d black calc" id="calculator"><div class="wrap split">
   <div>
-    <span class="label">Featured peptides</span>
-    <h2 style="margin-top:10px">Peptide therapy that works as hard as <em class="ac">you do.</em></h2>
-    <p class="lede">Protocols built around your goals, prescribed by a licensed provider and guided by your labs.</p>
-    <ul class="pgoals">
-      <li>Support fat loss</li><li>Improve sleep</li><li>Strengthen immunity</li><li>Accelerate recovery</li>
-    </ul>
-    <div class="cta-row"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="more" href="peptides.html">Explore peptide therapy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-    <p class="note" style="margin-top:18px">Peptide names and prices load from the catalog. <span class="tbd">PLACEHOLDER</span> Prescription treatment requires a licensed provider's approval.</p>
+    <span class="label">Weight loss calculator</span>
+    <h2 style="margin-top:10px">See where you stand, and where <em class="ac">you could go.</em></h2>
+    <p class="lede">Check your BMI in seconds, then enter your weight and goal to see an estimated timeline.</p>
+    <div class="cta-row"><a class="btn btn-lime" href="weight-loss.html">See my weight loss projection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="more" href="weight-loss.html">Explore weight loss <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <p class="note" style="margin-top:18px">Estimates are for education, not a promise of results. Individual results vary, and a licensed provider decides whether treatment is appropriate.</p>
   </div>
-  <div class="photo"><img src="img/vials.jpg" alt="A row of glass vials" loading="lazy" /></div>
+  <div class="bmi-mini dark">
+    <span class="label">30 second BMI check</span>
+    <h3>Know your number.</h3><p class="lead">Slide in your height and weight. A provider looks at your BMI together with your labs and health history.</p>
+    <div class="bmi-num"><b id="bmiVal">28.9</b><span id="bmiCat">Overweight</span></div>
+    <div class="scale"><i id="bmiPin"></i></div>
+    <div class="scale-l"><span>Under 18.5</span><span>18.5 to 24.9</span><span>25 to 29.9</span><span>30 and over</span></div>
+    <div class="field"><label>Height <b id="hOut">5'9"</b></label><input type="range" id="hIn" min="56" max="80" value="69" aria-label="Height" /></div>
+    <div class="field"><label>Weight <b id="wOut">196 lb</b></label><input type="range" id="wIn" min="90" max="400" value="196" aria-label="Weight" /></div>
+    <a class="more" href="weight-loss.html">Open the full BMI tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="note">BMI is a screening estimate, not a diagnosis. A licensed provider decides whether treatment is appropriate.</p>
+  </div>
 </div></section>
 
 <section class="how off" id="how"><div class="wrap">
