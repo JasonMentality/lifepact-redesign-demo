@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Home (style test B) | LifePact redesign draft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@400;500;600&display=swap" />
+<style>
+  :root { --esp: #2a1a14; --esp-2: #3a251c; --sand: #e3d2be; --sand-2: #d6c1a8; --cream: #fbf7f2; --glow: #e39447; --rust: #b4452b; --ink: #2a1a14; --muted: #6b574b; --line: rgba(42,26,20,.16); --r: 22px; --pad: clamp(16px, 4vw, 44px); --max: 1280px; }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--sand); line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+  h1, h2, h3, .serif { font-family: Fraunces, Georgia, serif; font-weight: 300; letter-spacing: -.02em; line-height: 1.04; }
+  h2 { font-size: clamp(2.1rem, 5.4vw, 4.2rem); }
+  h2 i, h1 i, .serif i { font-style: italic; }
+  .eyebrow { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 22px; border-radius: 10px; font-size: .78rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; transition: transform .15s, background .2s; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-rust { background: var(--rust); color: #fff; }
+  .btn-cream { background: var(--sand); color: var(--esp); }
+  .btn-ghost { background: rgba(255,255,255,.16); color: #fff; }
+  .btn-dark { background: var(--esp); color: var(--cream); }
+  .tbd { display: inline-block; background: #fff4cf; color: #6b5200; border: 1px dashed #d9b84a; border-radius: 6px; padding: 1px 7px; font-size: .7rem; font-weight: 600; letter-spacing: .02em; vertical-align: middle; font-family: Inter, sans-serif; text-transform: none; }
+
+  /* header */
+  .util { background: var(--esp); color: var(--sand); font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .util .wrap { display: flex; justify-content: space-between; gap: 16px; padding-top: 11px; padding-bottom: 11px; }
+  .util a { text-decoration: underline; text-underline-offset: 3px; }
+  header { position: sticky; top: 0; z-index: 30; background: var(--esp); color: #fff; }
+  header .wrap { display: flex; align-items: center; gap: 12px; height: 72px; }
+  header .logo img { height: 44px; width: auto; filter: brightness(0) invert(1); opacity: .92; }
+  header nav { display: flex; gap: 22px; margin: 0 auto; font-size: .8rem; font-weight: 500; letter-spacing: .04em; color: var(--sand); }
+  header nav a:hover { color: #fff; }
+  header .right { display: flex; gap: 10px; margin-left: auto; }
+  @media (max-width: 1060px) { header nav { display: none; } }
+  @media (max-width: 520px) { header .btn-ghost { display: none; } header .btn { padding: 12px 16px; } }
+
+  /* hero */
+  .top { background: linear-gradient(180deg, var(--esp) 0%, #6a2c1c 30%, #c06a35 62%, var(--glow) 82%, var(--sand) 100%); padding: 10px 0 70px; }
+  .hero { position: relative; border-radius: 26px; overflow: hidden; min-height: min(72vh, 640px); display: flex; align-items: flex-end; background: #000; }
+  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,6,.25), rgba(20,10,6,.1) 40%, rgba(20,10,6,.55)); }
+  .marq { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-58%); z-index: 2; overflow: hidden; white-space: nowrap; color: var(--sand); pointer-events: none; }
+  .marq div { display: inline-block; animation: slide 38s linear infinite; font-family: Fraunces, serif; font-weight: 300; font-size: clamp(4rem, 15vw, 11.5rem); letter-spacing: -.03em; line-height: 1; }
+  .marq span { padding-right: .35em; } .marq i { font-style: italic; }
+  @keyframes slide { to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) { .marq div { animation: none; } }
+  .hero .bar { position: relative; z-index: 3; margin: 0 clamp(12px, 5vw, 64px) clamp(14px, 4vw, 38px); width: 100%; background: var(--sand); border-radius: 12px; padding: 18px 22px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+  .hero .bar h1 { font-family: Inter, sans-serif; font-size: 1.02rem; font-weight: 500; letter-spacing: 0; line-height: 1.4; max-width: 52ch; }
+  .hero .bar h1 b { font-weight: 600; }
+  @media (max-width: 700px) { .hero { min-height: 68vh; } .hero .bar { flex-direction: column; align-items: stretch; } .hero .bar .btn { width: 100%; } }
+
+  /* statement */
+  .state { text-align: center; padding: clamp(40px, 7vw, 90px) 0 clamp(30px, 5vw, 60px); background: linear-gradient(180deg, var(--sand), var(--sand)); margin-top: -1px; }
+  .top + .state { background: var(--sand); }
+  .state h2 { max-width: 16ch; margin: 0 auto; }
+  .state p { max-width: 50ch; margin: 22px auto 0; font-size: 1.08rem; color: var(--ink); }
+
+  /* tilted photos */
+  .tilt { display: flex; justify-content: center; gap: clamp(10px, 2vw, 26px); padding: 30px 0 70px; overflow: hidden; }
+  .tilt img { width: clamp(150px, 21vw, 300px); aspect-ratio: 1; object-fit: cover; border-radius: 14px; flex: none; }
+  .tilt img:nth-child(1) { transform: rotate(-16deg) translateY(46px); } .tilt img:nth-child(2) { transform: rotate(-6deg) translateY(8px); }
+  .tilt img:nth-child(3) { transform: rotate(0deg); } .tilt img:nth-child(4) { transform: rotate(7deg) translateY(10px); } .tilt img:nth-child(5) { transform: rotate(16deg) translateY(48px); }
+
+  /* two column */
+  .glowbg { background: radial-gradient(60% 70% at 100% 30%, rgba(227,148,71,.75), rgba(227,148,71,0) 70%), var(--sand); }
+  .two { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(24px, 6vw, 90px); padding: clamp(40px, 7vw, 100px) var(--pad); }
+  .two h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+  .two p { font-size: 1.06rem; margin-bottom: 18px; max-width: 54ch; }
+  .creds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .creds span { border: 1px solid var(--ink); border-radius: 999px; padding: 7px 14px; font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+  @media (max-width: 800px) { .two { grid-template-columns: 1fr; } }
+
+  /* standard carousel */
+  .std { margin: 0 var(--pad); border-radius: 26px; background: radial-gradient(90% 120% at 30% 60%, #a14524 0%, #5a2416 45%, var(--esp) 100%); color: var(--cream); padding: clamp(26px, 4vw, 46px) 0 clamp(26px, 4vw, 46px) clamp(22px, 4vw, 46px); display: grid; grid-template-columns: minmax(180px, 250px) 1fr; gap: 24px; overflow: hidden; }
+  .std h2 { font-size: clamp(1.9rem, 3.4vw, 2.7rem); }
+  .std .arrows { display: flex; gap: 8px; margin-top: 22px; }
+  .std .arrows button { width: 46px; height: 36px; border-radius: 8px; border: 0; background: var(--sand); color: var(--esp); font-size: 1rem; cursor: pointer; }
+  .std .arrows button:first-child { background: rgba(255,255,255,.18); color: #fff; }
+  .rail { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-right: var(--pad); }
+  .rail::-webkit-scrollbar { display: none; }
+  .card { flex: 0 0 min(340px, 78%); scroll-snap-align: start; background: var(--esp); border-radius: 16px; padding: 28px; min-height: 300px; display: flex; flex-direction: column; }
+  .card svg { width: 44px; height: 44px; color: #e8b9a0; margin-bottom: auto; }
+  .card h3 { font-size: 1.7rem; margin: 34px 0 12px; }
+  .card p { font-size: .95rem; color: #dccdbd; }
+  @media (max-width: 800px) { .std { grid-template-columns: 1fr; } }
+
+  /* services */
+  .big { text-align: center; padding: clamp(60px, 10vw, 130px) var(--pad) clamp(30px, 5vw, 60px); }
+  .big h2 { font-size: clamp(2.4rem, 8vw, 6.4rem); max-width: 13ch; margin: 0 auto; }
+  .big p { margin-top: 18px; font-size: 1.05rem; }
+  .svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(12px, 2vw, 22px); }
+  .svc a { display: block; }
+  .svc .im { position: relative; border-radius: 14px; overflow: hidden; aspect-ratio: 1; background: var(--esp); }
+  .svc .im img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+  .svc a:hover .im img { transform: scale(1.04); }
+  .svc .im span { position: absolute; top: 12px; left: 12px; background: rgba(42,26,20,.72); color: #fff; border-radius: 6px; padding: 5px 9px; font-size: .62rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; backdrop-filter: blur(6px); }
+  .svc h3 { font-family: Inter, sans-serif; font-weight: 400; letter-spacing: -.01em; font-size: clamp(1.15rem, 2.2vw, 1.7rem); margin-top: 14px; }
+  .svc small { color: var(--muted); font-size: .9rem; }
+  @media (max-width: 800px) { .svc { grid-template-columns: 1fr 1fr; } }
+
+  /* membership */
+  .mem { padding: clamp(60px, 9vw, 120px) 0 0; }
+  .mem .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .mem h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); max-width: 14ch; }
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 30px; }
+  .plan { background: var(--cream); border-radius: 16px; padding: 26px; }
+  .plan .eyebrow { color: var(--muted); }
+  .plan .price { font-family: Fraunces, serif; font-weight: 300; font-size: 3.2rem; line-height: 1; margin: 14px 0 16px; letter-spacing: -.03em; }
+  .plan .price small { font-family: Inter, sans-serif; font-size: .9rem; color: var(--muted); letter-spacing: 0; }
+  .plan li { list-style: none; padding: 9px 0; border-top: 1px solid var(--line); font-size: .93rem; }
+  .plan ul { padding: 0; }
+  .save { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
+  .save div { border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .save span { display: block; font-size: .82rem; color: var(--muted); }
+  .save b { font-family: Fraunces, serif; font-weight: 300; font-size: 1.9rem; letter-spacing: -.02em; }
+  .save em { font-style: normal; font-size: .82rem; color: var(--muted); display: block; }
+  .note { font-size: .78rem; color: var(--muted); margin-top: 14px; }
+  @media (max-width: 800px) {
+    .plans, .save { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 30px calc(var(--pad) * -1) 0; padding: 0 var(--pad) 6px; scroll-padding-left: var(--pad); }
+    .save { margin-top: 14px; }
+    .plans::-webkit-scrollbar, .save::-webkit-scrollbar { display: none; }
+    .plan { flex: 0 0 80%; scroll-snap-align: start; } .save div { flex: 0 0 58%; scroll-snap-align: start; }
+  }
+
+  /* how */
+  .how { margin: clamp(60px, 9vw, 120px) var(--pad) 0; background: var(--esp); color: var(--cream); border-radius: 26px; padding: clamp(40px, 6vw, 80px) clamp(20px, 4vw, 56px); }
+  .how h2 { text-align: center; font-size: clamp(2rem, 4.4vw, 3.4rem); }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
+  .step { border-top: 1px solid rgba(255,255,255,.25); padding-top: 18px; }
+  .step .eyebrow { color: #e8b9a0; }
+  .step h3 { font-family: Inter, sans-serif; font-weight: 500; letter-spacing: -.01em; font-size: 1.2rem; line-height: 1.25; margin: 12px 0 10px; }
+  .step p { font-size: .93rem; color: #dccdbd; }
+  .how .cta { text-align: center; margin-top: 44px; }
+  @media (max-width: 900px) {
+    .steps { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: calc(clamp(20px, 4vw, 56px) * -1); padding-right: 20px; }
+    .steps::-webkit-scrollbar { display: none; } .step { flex: 0 0 74%; scroll-snap-align: start; }
+  }
+
+  /* quote + footer */
+  .quote { text-align: center; padding: clamp(70px, 11vw, 150px) var(--pad); background: radial-gradient(50% 80% at 0% 60%, rgba(227,148,71,.7), rgba(227,148,71,0) 70%), var(--sand); }
+  .quote p { font-family: Fraunces, serif; font-weight: 300; font-size: clamp(1.7rem, 4.2vw, 3.2rem); line-height: 1.12; letter-spacing: -.02em; max-width: 22ch; margin: 0 auto 30px; }
+  footer { background: var(--esp); color: #cdbcab; font-size: .8rem; padding: 46px 0 60px; }
+  footer .row { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: center; padding-bottom: 26px; border-bottom: 1px solid rgba(255,255,255,.14); }
+  footer img { height: 46px; filter: brightness(0) invert(1); opacity: .9; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; color: var(--sand); font-size: .84rem; }
+  footer p { margin-top: 14px; max-width: 110ch; }
+  .draft { position: fixed; left: 12px; bottom: 12px; z-index: 40; background: rgba(42,26,20,.9); color: #fff; font-size: .72rem; padding: 8px 12px; border-radius: 999px; }
+  .draft a { text-decoration: underline; }
+  @media (max-width: 700px) { .draft { display: none; } }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--esp); color: #fff; padding: 12px 18px; border-radius: 10px; font-size: .86rem; z-index: 60; box-shadow: 0 10px 30px rgba(0,0,0,.3); max-width: 90vw; }
+</style>
+</head>
+<body>
+<div class="util"><div class="wrap"><span>HSA and FSA cards accepted</span><a href="#demo-assessment">Free online assessment</a></div></div>
+<header><div class="wrap">
+  <a class="logo" href="index.html" aria-label="LifePact home"><img src="../a/lifepact-wordmark.png" alt="LifePact" /></a>
+  <nav aria-label="Main"><a href="../weight-loss.html">Weight Loss</a><a href="../hormones.html">Hormones</a><a href="../peptides.html">Peptides</a><a href="../labs.html">Labs</a><a href="../membership.html">Membership</a><a href="../men.html">Men</a><a href="../women.html">Women</a></nav>
+  <div class="right"><a class="btn btn-ghost" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="btn btn-cream" href="#demo-assessment">Find my plan</a></div>
+</div></header>
+
+<main>
+<div class="top"><div class="wrap">
+  <div class="hero">
+    <img src="../img/hero.jpg" alt="A woman and a man running on a trail" fetchpriority="high" />
+    <div class="marq" aria-hidden="true"><div><span>Make the <i>Pact</i></span><span>Make the <i>Pact</i></span><span>Make the <i>Pact</i></span><span>Make the <i>Pact</i></span><span>Make the <i>Pact</i></span><span>Make the <i>Pact</i></span></div></div>
+    <div class="bar"><h1><b>It's not a quick fix. It's a pact with your potential.</b> Care built around your biology, prescribed by licensed providers and delivered to your door.</h1><a class="btn btn-rust" href="#demo-assessment">Find my plan</a></div>
+  </div>
+</div></div>
+
+<section class="state"><div class="wrap">
+  <h2>It's all <i>connected.</i></h2>
+  <p>Hormones, metabolism, inflammation and blood sugar shape one another. We look at all four together, then build one plan around you.</p>
+</div></section>
+
+<div class="tilt" aria-hidden="true">
+  <img src="../img/perform.jpg" alt="" loading="lazy" /><img src="../img/face.jpg" alt="" loading="lazy" /><img src="../img/swim.jpg" alt="" loading="lazy" /><img src="../img/gym.jpg" alt="" loading="lazy" /><img src="../img/man-walk.jpg" alt="" loading="lazy" />
+</div>
+
+<section class="glowbg"><div class="wrap two" style="padding-left:var(--pad);padding-right:var(--pad)">
+  <div>
+    <h2>Peptides are everywhere right now. <i>Not all of them are equal.</i></h2>
+    <div class="creds"><span>LegitScript Certified</span><span>Licensed providers</span><span>Licensed pharmacy partner</span></div>
+  </div>
+  <div>
+    <p>Peptides are having a moment, and a lot of what is sold online never passes through a provider or a pharmacy. What is in the vial depends on who made it and who checked it, and a label cannot tell you that.</p>
+    <p>LifePact works the other way round. Nothing ships until a licensed provider has reviewed your labs and prescribed it, and every prescription is filled by a licensed compounding pharmacy.</p>
+    <p class="note">Compounded medications are not reviewed or approved by the FDA. <span class="tbd">TESTING AND PURITY DETAILS FROM LIFEPACT'S PHARMACY</span></p>
+  </div>
+</div></section>
+
+<section class="std" aria-label="The LifePact standard">
+  <div><h2>The LifePact <i>standard</i></h2><div class="arrows"><button type="button" id="prev" aria-label="Previous">&larr;</button><button type="button" id="next" aria-label="Next">&rarr;</button></div></div>
+  <div class="rail" id="rail">
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v4l4 7a5 5 0 0 1-4.5 7h-5A5 5 0 0 1 5 14l4-7z"/><path d="M7.5 14h9"/></svg><h3>Prescribed, not sold</h3><p>A licensed provider decides which protocol, if any, is right for you.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.500-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Filled by a licensed pharmacy</h3><p>Prescriptions are fulfilled through our licensed compounding pharmacy partner.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-5 3 3 5-7"/></svg><h3>Guided by your labs</h3><p>Your protocol starts from your bloodwork and is monitored and fine-tuned over time.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M9 13.500 8 21l4-2 4 2-1-7.500"/></svg><h3>LegitScript Certified</h3><p>Our certification is always available to confirm.</p></div>
+    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5"/><circle cx="15" cy="15" r="5"/></svg><h3>One plan, built around you</h3><p>Hormones, metabolism, inflammation and blood sugar are read together, not one at a time.</p></div>
+  </div>
+</section>
+
+<section><div class="big">
+  <h2>Your best <i>starts here.</i></h2>
+  <p>Pick what you want to work on. We'll show you where to begin.</p>
+</div>
+<div class="wrap"><div class="svc">
+  <a href="../weight-loss.html"><div class="im"><img src="../img/jog.jpg" alt="" loading="lazy" /><span>GLP-1</span></div><h3>Weight loss</h3><small>GLP-1 medications and metabolic support</small></a>
+  <a href="../hormones.html"><div class="im"><img src="../img/kitchen.jpg" alt="" loading="lazy" /><span>TRT &middot; HRT</span></div><h3>Hormones</h3><small>TRT for men, HRT for women</small></a>
+  <a href="../peptides.html"><div class="im"><img src="../img/vials.jpg" alt="" loading="lazy" /><span>Prescription</span></div><h3>Peptide therapy</h3><small>Protocols built around your goals</small></a>
+  <a href="../labs.html"><div class="im"><img src="../img/bloodwork.jpg" alt="" loading="lazy" /><span>Bloodwork</span></div><h3>Advanced labs</h3><small>Know your numbers</small></a>
+  <a href="#demo-supplements"><div class="im"><img src="../img/nmn-stone.jpg" alt="" loading="lazy" /><span>Supplement</span></div><h3>NMN Elite</h3><small>Daily supplement</small></a>
+  <a href="../membership.html"><div class="im"><img src="../img/group.jpg" alt="" loading="lazy" /><span>From $99/mo</span></div><h3>Membership</h3><small>Members get more, and pay less</small></a>
+</div>
+<p class="note">Prescription treatment requires a licensed provider's approval. Compounded medications are not reviewed or approved by the FDA.</p>
+</div></section>
+
+<section class="mem"><div class="wrap">
+  <div class="head"><h2>Members get more, <i>and pay less.</i></h2><a class="btn btn-dark" href="../membership.html">See membership</a></div>
+  <div class="plans">
+    <div class="plan"><span class="eyebrow">Wellness, Peptides &amp; Weight Loss</span><p class="price">$99<small>/mo</small></p><ul><li>Member pricing on all products</li><li>Provider visits included</li><li>Your own wellness advisor</li></ul></div>
+    <div class="plan"><span class="eyebrow">HRT</span><p class="price">$189<small>/mo</small></p><ul><li>Hormone medication included</li><li>Required sync visits with your provider</li><li>Provider messaging and a wellness advisor</li></ul></div>
+    <div class="plan"><span class="eyebrow">HRT + Peptides</span><p class="price">$239<small>/mo</small></p><ul><li>Everything in both plans</li></ul></div>
+  </div>
+  <div class="save">
+    <div><span>Tirzepatide 60 mg</span><b>$449</b><em>Non-member $589</em></div>
+    <div><span>Semaglutide 5 mg</span><b>$269</b><em>Non-member $359</em></div>
+    <div><span>BPC-157 15 mg</span><b>$229</b><em>Non-member $299</em></div>
+    <div><span>Follow-up bloodwork</span><b>$79</b><em>Non-member $199</em></div>
+  </div>
+  <p class="note">HRT is available to members only. <span class="tbd">DRAFT PRICING, NOT FINAL</span></p>
+</div></section>
+
+<section class="how">
+  <h2>Four steps. <i>One plan that's yours.</i></h2>
+  <div class="steps">
+    <div class="step"><span class="eyebrow">Step 1</span><h3>Take the online assessment</h3><p>A short intake about your goals, your history and how you feel day to day.</p></div>
+    <div class="step"><span class="eyebrow">Step 2</span><h3>Get advanced labs</h3><p>Comprehensive testing shows what your hormones, biomarkers and metabolic health are really telling you.</p></div>
+    <div class="step"><span class="eyebrow">Step 3</span><h3>Meet your provider</h3><p>A licensed provider reviews your results with you online and builds a plan around your biology.</p></div>
+    <div class="step"><span class="eyebrow">Step 4</span><h3>Start, then keep improving</h3><p>Your protocol ships to your door. Your portal keeps your plan, labs and care team in one place.</p></div>
+  </div>
+  <div class="cta"><a class="btn btn-cream" href="#demo-assessment">Find my plan</a></div>
+</section>
+
+<section class="quote">
+  <p>&ldquo;Personalized care that hears you, supports you, and <i>evolves with you.</i>&rdquo;</p>
+  <a class="btn btn-rust" href="#demo-assessment">Find my plan</a>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="row"><img src="../a/lifepact-wordmark.png" alt="LifePact" /><nav aria-label="Footer"><a href="../weight-loss.html">Weight loss</a><a href="../hormones.html">Hormones</a><a href="../peptides.html">Peptides</a><a href="../labs.html">Labs</a><a href="../membership.html">Membership</a><a href="../faq.html">FAQ</a><a href="../index.html">Version A home</a></nav></div>
+  <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are fulfilled by a licensed pharmacy partner. Compounded medications are not reviewed or approved by the FDA.</p>
+  <p>*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+  <p>Content on this site is for education and is not medical advice. Individual results vary.</p>
+</div></footer>
+<div class="draft">Style test B &middot; <a href="../index.html">see version A</a></div>
+<script>
+  const rail = document.getElementById("rail");
+  const step = () => (rail.querySelector(".card").offsetWidth + 14);
+  document.getElementById("next").onclick = () => rail.scrollBy({ left: step(), behavior: "smooth" });
+  document.getElementById("prev").onclick = () => rail.scrollBy({ left: -step(), behavior: "smooth" });
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#demo-"]'); if (!a) return; e.preventDefault();
+    document.querySelector(".toast")?.remove();
+    const t = document.createElement("div"); t.className = "toast";
+    t.textContent = a.getAttribute("href") === "#demo-supplements" ? "On the real site this opens the NMN Elite page." : "On the real site this opens the free online assessment.";
+    document.body.appendChild(t); setTimeout(() => t.remove(), 3200);
+  });
+</script>
+</body>
+</html>
