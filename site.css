@@ -614,7 +614,7 @@
   /* ---- Version B look for every page: white page, sage offer bar, black pill buttons, rounded inset blocks ---- */
   :root { --bpad: clamp(10px, 1.4vw, 18px); --brad: clamp(26px, 3vw, 40px); }
   h1, h2 { font-weight: 800; }
-  .announce { background: #000; color: #fff; display: flex; align-items: center; justify-content: center; gap: 12px; font-weight: 500; font-size: .84rem; padding: 8px 14px; }
+  .announce { background: #3f4634; color: #fff; display: flex; align-items: center; justify-content: center; gap: 12px; font-weight: 500; font-size: .84rem; padding: 8px 14px; }
   .announce a { text-decoration: none; background: var(--lime); color: #000; border-radius: 999px; padding: 5px 14px; margin-left: 0; white-space: nowrap; }
   header { background: rgba(255,255,255,.92); border-bottom: 0; }
   .wrap.nav { max-width: none; padding: 0 var(--bpad); gap: 14px; }
@@ -637,7 +637,9 @@
   section.sand { background: #bac095; }
   section.d + section.d, section.off + section.off, section.sand + section.sand { margin-top: 0; }
   .prod, .banner, .photo, .photo img { border-radius: 26px; }
-  footer { margin: var(--bpad); border-radius: var(--brad); }
+  footer { margin: var(--bpad); border-radius: var(--brad); background: #3f4634; color: #dcdfd0; }
+  .d.black { background: #3f4634; }
+  section.d.black .step, section.d.black .ci { background: rgba(255,255,255,.1); color: #fff; }
   .prod.cat .bd { padding: 20px; gap: 6px; }
   .prod.cat .label { color: var(--forest); }
   .prod.cat h3 { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 1.25rem; }
