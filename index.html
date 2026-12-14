@@ -41,8 +41,7 @@
 
   /* hero: one film, the headline on top, two cards along the bottom */
   .hero { position: relative; margin: 6px var(--pad) 0; border-radius: var(--rr); overflow: hidden; min-height: clamp(540px, calc(100svh - 128px), 900px); display: flex; flex-direction: column; justify-content: flex-end; color: #fff; background: #23271c; padding: clamp(18px, 3vw, 44px); }
-  .hero > img, .hero > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; }
-  @media (max-width: 760px) { .hero > img, .hero > video { object-position: 79% 22%; } }
+  .hero > img, .hero > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
   .hero > video { transition: opacity .7s linear; }
   .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.42) 62%, rgba(0,0,0,.82) 100%); }
   .hero > * { position: relative; z-index: 1; }
