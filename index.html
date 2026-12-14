@@ -10,188 +10,244 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600;800&display=swap" />
 <style>
   /* LifePact brand kit: Inter + Encode Sans Expanded; olive, khaki, off-white, grey, sage, black */
-  :root { --olive: #59614b; --olive-d: #3f4634; --khaki: #9e9b88; --off: #f2f0ef; --grey: #c9c8c7; --sage: #bac095; --ink: #000; --muted: #5f5e55; --line: #dfdddb; --r: 28px; --pad: clamp(10px, 1.4vw, 18px); --in: clamp(20px, 5vw, 76px); }
+  :root { --olive: #59614b; --olive-d: #3f4634; --khaki: #9e9b88; --off: #f2f0ef; --grey: #c9c8c7; --sage: #bac095; --lime: #cfe59b; --ink: #000; --muted: #5f5e55; --line: #dfdddb; --r: 28px; --rr: clamp(26px, 3vw, 40px); --pad: clamp(10px, 1.4vw, 18px); --in: clamp(20px, 5vw, 76px); --gap: clamp(26px, 3.4vw, 48px); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { font-family: Inter, system-ui, sans-serif; color: var(--ink); background: #fff; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   img { display: block; max-width: 100%; }
   a { color: inherit; text-decoration: none; }
   button { font: inherit; cursor: pointer; }
-  h1, h2, h3 { font-family: "Encode Sans Expanded", Inter, sans-serif; font-weight: 600; letter-spacing: -.02em; line-height: 1.08; }
-  .pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 46px; padding: 0 22px; border-radius: 999px; font-size: .9rem; font-weight: 600; white-space: nowrap; transition: transform .15s, background .2s; }
+  h1, h2, h3 { font-family: "Encode Sans Expanded", Inter, sans-serif; font-weight: 800; letter-spacing: -.025em; line-height: 1.02; text-wrap: balance; }
+  .pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 999px; font-size: .92rem; font-weight: 700; white-space: nowrap; transition: transform .15s, background .2s; border: 0; }
   .pill:hover { transform: translateY(-1px); }
-  .p-sage { background: var(--sage); color: #000; } .p-black { background: #000; color: #fff; } .p-white { background: #fff; color: #000; }
-  .p-glass { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.45); backdrop-filter: blur(8px); }
-  .p-line { border: 1px solid var(--grey); color: #000; background: #fff; }
+  .p-lime { background: var(--lime); color: #000; } .p-lime:hover { background: #bfd884; }
+  .p-black { background: #000; color: #fff; } .p-white { background: #fff; color: #000; }
+  .p-out { border: 1.5px solid currentColor; background: transparent; }
   .tbd { display: inline-block; background: #fff4cf; color: #6b5200; border: 1px dashed #d9b84a; border-radius: 6px; padding: 1px 7px; font-size: .68rem; font-weight: 600; vertical-align: middle; }
 
-  /* promo + header */
-  .promo { background: var(--sage); font-size: .84rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px 14px; text-align: center; }
-  .promo a { background: rgba(0,0,0,.1); border-radius: 999px; padding: 5px 14px; font-weight: 600; white-space: nowrap; }
-  header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); }
+  /* offer bar + header */
+  .promo { background: #000; color: #fff; font-size: .84rem; font-weight: 500; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 8px 14px; text-align: center; }
+  .promo a { background: var(--lime); color: #000; border-radius: 999px; padding: 4px 14px; font-weight: 700; white-space: nowrap; }
+  header { position: sticky; top: 0; z-index: 30; background: rgba(255,255,255,.94); backdrop-filter: blur(12px); }
   header .in { display: flex; align-items: center; gap: 14px; height: 68px; padding: 0 var(--pad); }
   header .logo img { height: 46px; width: auto; }
-  header nav { display: flex; gap: 22px; margin-left: 26px; font-size: .9rem; font-weight: 500; }
+  header nav { display: flex; gap: 22px; margin-left: 26px; font-size: .9rem; font-weight: 600; }
   header nav a:hover { color: var(--olive); }
   header .right { margin-left: auto; display: flex; gap: 8px; }
   header .pill { height: 40px; padding: 0 18px; font-size: .84rem; }
+  header .p-out { border: 1.5px solid #000; }
   @media (max-width: 1000px) { header nav { display: none; } }
+  @media (max-width: 480px) { .promo span { font-size: .76rem; } }
 
-  /* top: headline, two tiles, four chips */
-  .top { padding: 6px var(--pad) var(--pad); }
-  .top h1 { font-size: clamp(2rem, 4.6vw, 3.6rem); padding: 10px 4px 22px; }
-  .top h1 span { color: var(--olive); }
-  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--pad); }
-  .tile { position: relative; border-radius: var(--r); overflow: hidden; min-height: clamp(210px, 27vw, 360px); color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 22px 24px; background: var(--olive-d); }
-  .tile > img { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
-  .tile > video { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .45s; }
-  .tile::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(40,46,30,.82), rgba(40,46,30,.25) 60%, rgba(40,46,30,0)); }
-  .tile h2, .tile .go { position: relative; z-index: 1; }
-  .tile h2 { font-size: clamp(1.25rem, 2.1vw, 1.7rem); font-weight: 500; max-width: 14ch; }
-  .tile h2 span { color: var(--sage); display: block; }
-  .tile .go { display: flex; justify-content: space-between; align-items: center; font-size: .92rem; font-weight: 500; }
-  .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--pad); margin-top: var(--pad); }
-  .chip { display: flex; align-items: center; gap: 10px; background: var(--off); border-radius: 20px; padding: 10px 18px 10px 22px; min-height: 84px; font-family: "Encode Sans Expanded", sans-serif; font-weight: 500; font-size: 1rem; transition: background .2s; }
-  .chip:hover { background: #e9e6e3; }
-  .chip span { color: var(--olive); }
-  .chip img { width: 64px; height: 64px; object-fit: cover; border-radius: 14px; margin-left: auto; mix-blend-mode: multiply; }
-  .chip i { font-style: normal; font-size: 1.3rem; color: var(--muted); }
-  @media (max-width: 900px) { .chips { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 640px) { .duo { grid-template-columns: 1fr; } .chip { font-size: .86rem; padding: 8px 10px 8px 14px; min-height: 68px; } .chip img { width: 46px; height: 46px; } .chip i { display: none; } }
+  /* hero: one film, the headline on top, two cards along the bottom */
+  .hero { position: relative; margin: 6px var(--pad) 0; border-radius: var(--rr); overflow: hidden; min-height: clamp(540px, calc(100svh - 128px), 900px); display: flex; flex-direction: column; justify-content: flex-end; color: #fff; background: #23271c; padding: clamp(18px, 3vw, 44px); }
+  .hero > img, .hero > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 36%; }
+  .hero > video { transition: opacity .5s; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,.05) 30%, rgba(0,0,0,.42) 62%, rgba(0,0,0,.82) 100%); }
+  .hero > * { position: relative; z-index: 1; }
+  .hero > img, .hero > video { position: absolute; z-index: 0; }
+  .hero h1 { font-size: clamp(2.9rem, 8.6vw, 7.6rem); line-height: .96; letter-spacing: -.035em; text-shadow: 0 2px 30px rgba(0,0,0,.35); }
+  .hero h1 span { display: block; color: var(--lime); }
+  .hcards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(20px, 3vw, 38px); max-width: 1040px; }
+  .hcard { border-radius: 22px; padding: 16px 16px 16px 22px; min-height: 86px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+  .hcard.a { background: var(--olive); } .hcard.b { background: #000; }
+  .hcard b { display: block; font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.2; }
+  .hcard small { display: block; font-size: .82rem; opacity: .85; margin-top: 3px; }
+  .hcard i { font-style: normal; flex: none; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; font-size: 1.3rem; }
+  .hcard .pill { flex: none; }
+  @media (max-width: 760px) { .hero { min-height: clamp(560px, calc(100svh - 118px), 760px); } .hcards { grid-template-columns: 1fr; gap: 8px; } .hcard { min-height: 72px; padding: 12px 12px 12px 18px; } .hcard .pill { height: 44px; padding: 0 18px; } }
 
-  /* chapters */
-  .chap { position: relative; margin: clamp(26px, 3.4vw, 48px) var(--pad); border-radius: clamp(26px, 3vw, 40px); overflow: hidden; color: #fff; background: var(--olive-d); }
+  /* four shortcuts + trust bar */
+  .under { padding: var(--pad) var(--pad) 0; }
+  .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--pad); }
+  .chip { display: flex; align-items: center; gap: 10px; background: #000; color: #fff; border-radius: 20px; padding: 10px 12px 10px 22px; min-height: 84px; font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; font-size: 1rem; transition: background .2s; }
+  .chip:hover { background: var(--olive-d); }
+  .chip span { color: var(--lime); }
+  .chip img { width: 64px; height: 64px; object-fit: cover; border-radius: 14px; margin-left: auto; }
+  .trust { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: var(--pad); border: 1.5px solid #000; border-radius: 20px; }
+  .trust div { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 10px; font-weight: 700; font-size: .9rem; text-align: left; line-height: 1.2; }
+  .trust div + div { border-left: 1.5px solid #000; }
+  .trust svg { flex: none; width: 24px; height: 24px; padding: 5px; border-radius: 50%; background: var(--lime); }
+  @media (max-width: 900px) { .chips { grid-template-columns: 1fr 1fr; } .trust { grid-template-columns: 1fr 1fr; } .trust div { justify-content: flex-start; padding: 13px 14px; font-size: .82rem; } .trust div:nth-child(3) { border-left: 0; } .trust div:nth-child(n+3) { border-top: 1.5px solid #000; } }
+  @media (max-width: 640px) { .chip { font-size: .84rem; padding: 8px 8px 8px 14px; min-height: 66px; } .chip img { width: 46px; height: 46px; } }
+
+  /* chapters: solid olive, sage and black blocks */
+  .chap { position: relative; margin: var(--gap) var(--pad); border-radius: var(--rr); overflow: hidden; color: #fff; background: var(--olive-d); }
   .chap > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .chap::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(47,54,36,.45), rgba(47,54,36,.62) 45%, rgba(40,46,30,.94)); }
-  .chap.k::before { background: linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,.7) 45%, rgba(0,0,0,.95)); }
-  .chap.kh::before { background: linear-gradient(180deg, rgba(98,95,78,.4), rgba(98,95,78,.66) 45%, rgba(78,76,62,.96)); }
-  .chap::before { background: linear-gradient(180deg, rgba(63,70,52,.55), rgba(63,70,52,.86) 42%, #3f4634 78%); }
-  .chap.k::before { background: linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.86) 42%, #000 78%); }
-  .chap.kh::before { background: linear-gradient(180deg, rgba(120,117,98,.5), rgba(120,117,98,.88) 60%, #787562); }
-  .chap.light { background: #e3e6d0; color: #000; }
-  .chap.light::before { display: none; }
-  .chap.light .head { padding: clamp(64px, 8vw, 120px) 20px clamp(44px, 5vw, 76px); }
-  .chap.light .gc { background: #fff; border-color: transparent; backdrop-filter: none; }
-  .chap.light .gc .tags span.rx { background: var(--off); color: #000; }
-  .chap.light .p-glass { background: transparent; color: #000; border-color: rgba(0,0,0,.5); }
-  .chap.light .p-white, .chap.light .head .p-sage { background: #000; color: #fff; }
-  .chap.light .fine { color: var(--muted); opacity: 1; }
+  .chap::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(63,70,52,.5), rgba(63,70,52,.9) 40%, #3f4634 66%); }
+  .chap.k { background: #000; } .chap.k::before { background: linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,.9) 40%, #000 66%); }
+  .chap.sg { background: var(--sage); color: #000; } .chap.sg::before, .chap.solid::before { display: none; }
+  .chap.solid { background: var(--olive); }
   .chap > div { position: relative; z-index: 2; }
-  .chap .head { text-align: center; padding: clamp(90px, 15vw, 210px) 20px clamp(60px, 9vw, 120px); }
-  .chap .head h2 { font-size: clamp(2.1rem, 5.6vw, 4.4rem); max-width: 14ch; margin: 0 auto 26px; }
-  .chap .head .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-  .chap h3.sub { font-size: clamp(1.15rem, 2vw, 1.5rem); font-weight: 500; padding: 0 var(--in) 18px; }
+  .chap .head { text-align: center; padding: clamp(80px, 12vw, 170px) 20px clamp(50px, 7vw, 96px); }
+  .chap.sg .head { padding-top: clamp(64px, 8vw, 110px); padding-bottom: clamp(40px, 5vw, 70px); }
+  .chap h2 { font-size: clamp(2.3rem, 6.6vw, 5.4rem); }
+  .chap .head h2 { max-width: 13ch; margin: 0 auto 28px; }
+  .chap .btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .chap h3.sub { font-size: clamp(1.15rem, 2vw, 1.55rem); font-weight: 600; letter-spacing: -.01em; line-height: 1.2; padding: 0 var(--in) 18px; }
   .rail { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0 var(--in); scroll-padding-left: var(--in); }
   .rail::-webkit-scrollbar { display: none; }
-  .gc { flex: 0 0 min(400px, 80%); scroll-snap-align: start; background: rgba(255,255,255,.13); border: 1px solid rgba(255,255,255,.2); backdrop-filter: blur(18px); border-radius: 26px; padding: 18px; display: flex; flex-direction: column; }
+  .gc { flex: 0 0 min(400px, 82%); scroll-snap-align: start; background: #fff; color: #000; border-radius: 26px; padding: 18px; display: flex; flex-direction: column; }
   .gc .tags { display: flex; gap: 6px; flex-wrap: wrap; }
-  .gc .tags span { background: var(--sage); color: #000; border-radius: 6px; padding: 3px 8px; font-size: .68rem; font-weight: 600; }
-  .gc .tags span.rx { background: rgba(255,255,255,.2); color: #fff; }
-  .gc .pic { height: clamp(170px, 20vw, 250px); margin: 14px 0; border-radius: 18px; overflow: hidden; }
+  .gc .tags span { background: var(--lime); color: #000; border-radius: 6px; padding: 3px 8px; font-size: .68rem; font-weight: 700; }
+  .gc .tags span.rx { background: #000; color: #fff; }
+  .gc .pic { height: clamp(170px, 19vw, 240px); margin: 14px 0; border-radius: 18px; overflow: hidden; background: var(--off); }
   .gc .pic img { width: 100%; height: 100%; object-fit: cover; }
   .gc .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-  .gc h4 { font-family: "Encode Sans Expanded", sans-serif; font-weight: 500; font-size: 1.2rem; letter-spacing: -.01em; }
-  .gc .from { font-size: .8rem; white-space: nowrap; opacity: .9; } .gc .from b { font-size: 1.15rem; }
-  .gc p { font-size: .84rem; opacity: .85; margin: 4px 0 16px; }
+  .gc h4 { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.15; }
+  .gc .from { font-size: .8rem; white-space: nowrap; } .gc .from b { font-size: 1.2rem; }
+  .gc p { font-size: .86rem; color: var(--muted); margin: 4px 0 16px; }
   .gc .acts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; }
-  .gc .acts .pill { height: 42px; padding: 0 10px; font-size: .84rem; }
-  .gc.fact { flex-basis: min(320px, 76%); min-height: 220px; }
-  .gc.fact h4 { margin: auto 0 8px; padding-top: 50px; }
-  .gc.fact p { margin: 0; }
+  .gc .acts .pill { height: 44px; padding: 0 10px; font-size: .86rem; }
+  .gc .more { margin-top: 12px; font-size: .84rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-align: center; }
+  .gc.fact { background: var(--olive); color: #fff; min-height: 210px; }
+  .gc.fact h4 { margin: auto 0 8px; padding-top: 44px; }
+  .gc.fact p { margin: 0; color: #e7e8dd; }
+  @media (min-width: 1000px) { .gc, .gc.fact { flex: 1 1 0; min-width: 0; } }
   .fine { text-align: center; font-size: .74rem; opacity: .85; max-width: 78ch; margin: 0 auto; padding: 26px 20px 34px; }
 
-  /* light sections */
-  .sec { padding: clamp(50px, 8vw, 110px) var(--in); }
-  .sec.off { background: var(--off); margin: clamp(26px, 3.4vw, 48px) var(--pad); border-radius: clamp(26px, 3vw, 40px); }
+  /* small BMI check */
+  .bmi .num { display: flex; align-items: baseline; gap: 10px; margin: 14px 0 6px; }
+  .bmi .num b { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 3.2rem; line-height: 1; letter-spacing: -.03em; }
+  .bmi .num span { font-weight: 700; font-size: .95rem; background: var(--off); border-radius: 999px; padding: 4px 12px; }
+  .bmi label { display: flex; justify-content: space-between; font-size: .84rem; font-weight: 600; margin-top: 12px; }
+  .bmi input { width: 100%; accent-color: var(--olive); height: 26px; }
+  .bmi .pill { margin-top: 14px; }
+  .bmi p { font-size: .72rem; margin: 10px 0 0; }
+
+  /* labs: it's all connected */
+  .conn { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(24px, 5vw, 70px); align-items: center; padding: clamp(44px, 7vw, 100px) var(--in); }
+  .conn .k { font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .74rem; color: var(--lime); }
+  .conn h2 { margin: 12px 0 20px; }
+  .conn h3 { font-size: clamp(1.2rem, 2.2vw, 1.7rem); font-weight: 800; margin-bottom: 8px; }
+  .conn p { max-width: 44ch; color: #eef0e4; }
+  .conn .btns { justify-content: flex-start; margin-top: 26px; }
+  .venn { position: relative; width: min(100%, 460px); aspect-ratio: 1; margin: 0 auto; }
+  .venn div { position: absolute; width: 58%; height: 58%; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,.22); display: flex; padding: 13%; font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; font-size: clamp(.6rem, 1.15vw, .84rem); text-transform: uppercase; letter-spacing: .07em; line-height: 1.25; }
+  .venn .c1 { left: 0; top: 0; } .venn .c2 { right: 0; top: 0; justify-content: flex-end; text-align: right; }
+  .venn .c3 { left: 0; bottom: 0; align-items: flex-end; } .venn .c4 { right: 0; bottom: 0; align-items: flex-end; justify-content: flex-end; text-align: right; }
+  .venn b { position: absolute; left: 50%; top: 50%; width: 26%; height: 26%; transform: translate(-50%, -50%); border-radius: 50%; background: var(--lime); color: #000; display: grid; place-items: center; font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: clamp(.9rem, 1.8vw, 1.35rem); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+  @media (max-width: 820px) { .conn { grid-template-columns: 1fr; } .venn { width: min(100%, 340px); } .venn div { font-size: .6rem; } }
+
+  /* membership */
+  .sec { padding: clamp(30px, 5vw, 70px) var(--in); }
   .sec .hd { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; }
-  .sec h2 { font-size: clamp(1.8rem, 4vw, 3rem); max-width: 16ch; }
+  .sec h2 { font-size: clamp(2rem, 5vw, 3.9rem); max-width: 14ch; }
   .sec h2 span { color: var(--olive); }
   .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-  .plan { background: #fff; border-radius: 22px; padding: 24px; }
-  .plan small { font-size: .7rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-  .plan .price { font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; font-size: 2.5rem; line-height: 1; margin: 12px 0 14px; letter-spacing: -.03em; }
-  .plan .price i { font-style: normal; font-family: Inter, sans-serif; font-size: .9rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
-  .plan ul { list-style: none; } .plan li { padding: 9px 0; border-top: 1px solid var(--line); font-size: .92rem; }
+  .plan { background: #000; color: #fff; border-radius: 22px; padding: 24px; }
+  .plan small { font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--lime); }
+  .plan .price { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 2.8rem; line-height: 1; margin: 12px 0 14px; letter-spacing: -.03em; }
+  .plan .price i { font-style: normal; font-family: Inter, sans-serif; font-size: .9rem; font-weight: 500; color: #c9c8c7; letter-spacing: 0; }
+  .plan ul { list-style: none; } .plan li { padding: 9px 0; border-top: 1px solid #333; font-size: .92rem; }
   .save { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
-  .save div { border: 1px solid var(--grey); border-radius: 18px; padding: 16px; }
+  .save div { border: 1.5px solid #000; border-radius: 18px; padding: 16px; }
   .save span, .save em { display: block; font-size: .82rem; color: var(--muted); font-style: normal; }
-  .save b { font-family: "Encode Sans Expanded", sans-serif; font-weight: 600; font-size: 1.5rem; }
+  .save b { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 1.6rem; }
   .note { font-size: .78rem; color: var(--muted); margin-top: 14px; }
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-  .step { background: var(--off); border-radius: 22px; padding: 22px; }
-  .step b.n { display: inline-flex; width: 34px; height: 34px; align-items: center; justify-content: center; border-radius: 50%; background: var(--sage); font-size: .86rem; }
-  .step h3 { font-size: 1.05rem; font-weight: 600; margin: 34px 0 8px; line-height: 1.25; }
-  .step p { font-size: .9rem; color: var(--muted); }
   @media (max-width: 860px) {
-    .plans, .save, .steps { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--in) * -1); margin-right: calc(var(--in) * -1); padding: 0 var(--in) 4px; scroll-padding-left: var(--in); }
-    .plans::-webkit-scrollbar, .save::-webkit-scrollbar, .steps::-webkit-scrollbar { display: none; }
-    .plan { flex: 0 0 80%; scroll-snap-align: start; } .save div { flex: 0 0 58%; scroll-snap-align: start; } .step { flex: 0 0 72%; scroll-snap-align: start; }
+    .plans, .save { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-left: calc(var(--in) * -1); margin-right: calc(var(--in) * -1); padding: 0 var(--in) 4px; scroll-padding-left: var(--in); }
+    .plans::-webkit-scrollbar, .save::-webkit-scrollbar { display: none; }
+    .plan { flex: 0 0 80%; scroll-snap-align: start; } .save div { flex: 0 0 58%; scroll-snap-align: start; }
   }
 
-  .end { margin: clamp(26px, 3.4vw, 48px) var(--pad) var(--pad); border-radius: clamp(26px, 3vw, 40px); background: var(--olive); color: #fff; text-align: center; padding: clamp(70px, 10vw, 140px) 20px; }
-  .end h2 { font-size: clamp(2rem, 5vw, 3.8rem); max-width: 15ch; margin: 0 auto 14px; }
-  .end h2 span { color: var(--sage); }
-  .end p { max-width: 46ch; margin: 0 auto 26px; opacity: .9; }
-  footer { padding: 40px var(--in) 60px; font-size: .78rem; color: var(--muted); }
-  footer .row { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
-  footer img { height: 50px; }
-  footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; color: #000; font-size: .86rem; font-weight: 500; }
-  footer p { margin-top: 12px; max-width: 110ch; }
-  .draft { position: fixed; left: 12px; bottom: 12px; z-index: 40; background: rgba(0,0,0,.85); color: #fff; font-size: .72rem; padding: 8px 12px; border-radius: 999px; }
+  /* NMN Elite: one slim row */
+  .nmn { display: flex; align-items: center; gap: 16px; margin: var(--gap) var(--pad) 0; background: #000; color: #fff; border-radius: 22px; padding: 10px 14px 10px 10px; }
+  .nmn img { width: 108px; height: 64px; object-fit: cover; border-radius: 14px; flex: none; }
+  .nmn b { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 1.1rem; white-space: nowrap; }
+  .nmn span { font-size: .9rem; color: #c9c8c7; }
+  .nmn .pill { margin-left: auto; height: 44px; flex: none; }
+  @media (max-width: 760px) { .nmn span { display: none; } .nmn img { width: 64px; } .nmn .pill { padding: 0 16px; font-size: .84rem; } .nmn b { font-size: .95rem; } }
+
+  .end { position: relative; overflow: hidden; margin: var(--pad); border-radius: var(--rr); background: var(--olive); color: #fff; text-align: center; padding: clamp(70px, 10vw, 140px) 20px; }
+  .end > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+  .end::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(63,70,52,.82); }
+  .end > :not(img) { position: relative; z-index: 2; }
+  .end h2 { font-size: clamp(2.3rem, 6.4vw, 5.2rem); max-width: 13ch; margin: 0 auto 16px; }
+  .end h2 span { color: var(--lime); }
+  .end p { max-width: 46ch; margin: 0 auto 26px; }
+
+  footer { margin: 0 var(--pad) var(--pad); border-radius: var(--rr); background: #000; color: #c9c8c7; padding: clamp(30px, 4vw, 56px) var(--in) 40px; font-size: .78rem; }
+  .signup { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; align-items: center; padding-bottom: 30px; margin-bottom: 30px; border-bottom: 1px solid #2a2a2a; }
+  .signup h3 { color: #fff; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 800; }
+  .signup p { margin-top: 6px; font-size: .86rem; }
+  .signup form { display: flex; gap: 8px; flex-wrap: wrap; }
+  .signup input { flex: 1 1 170px; min-width: 0; height: 48px; border-radius: 999px; border: 1px solid #3a3a3a; background: #151515; color: #fff; padding: 0 18px; font: inherit; font-size: .9rem; }
+  .signup input::placeholder { color: #8d8c86; }
+  .signup small { flex-basis: 100%; font-size: .72rem; }
+  footer .row { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-bottom: 22px; border-bottom: 1px solid #2a2a2a; }
+  footer .row img { height: 50px; filter: brightness(0) invert(1); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; color: #fff; font-size: .86rem; font-weight: 500; }
+  footer > p { margin-top: 12px; max-width: 110ch; }
+  @media (max-width: 760px) { .signup { grid-template-columns: 1fr; } }
+  .draft { position: fixed; left: 12px; bottom: 12px; z-index: 40; background: rgba(0,0,0,.85); color: #fff; font-size: .72rem; padding: 8px 12px; border-radius: 999px; border: 1px solid #444; }
   .draft a { text-decoration: underline; }
   @media (max-width: 700px) { .draft { display: none; } }
-  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #000; color: #fff; padding: 12px 18px; border-radius: 12px; font-size: .86rem; z-index: 60; max-width: 90vw; }
+  .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #000; color: #fff; padding: 12px 18px; border-radius: 12px; font-size: .86rem; z-index: 60; max-width: 90vw; border: 1px solid #444; }
 </style>
 </head>
 <body>
-<div class="promo"><span>Free online assessment, reviewed by a licensed provider</span><a href="#demo-assessment">Start now &rarr;</a></div>
+<div class="promo"><span>Free online assessment, reviewed by a licensed provider</span><a href="#demo-assessment">Find my plan</a></div>
 <header><div class="in">
   <a class="logo" href="index.html" aria-label="LifePact home"><img src="a/lifepact-wordmark.png" alt="LifePact" /></a>
   <nav aria-label="Main"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="membership.html">Membership</a></nav>
-  <div class="right"><a class="pill p-line" href="http://lifepactportal.com/account" target="_blank" rel="noopener" target="_blank" rel="noopener">Log in</a><a class="pill p-black" href="#demo-assessment">Find my plan</a></div>
+  <div class="right"><a class="pill p-out" href="http://lifepactportal.com/account" target="_blank" rel="noopener" target="_blank" rel="noopener">Log in</a><a class="pill p-lime" href="#demo-assessment">Find my plan</a></div>
 </div></header>
 
 <main>
-<section class="top">
+<section class="hero">
+  <img src="img/b-trail.jpg" alt="Two runners on a forest trail at sunrise" fetchpriority="high" />
+  <video src="img/b-trail.mp4" poster="img/b-trail.jpg" muted loop playsinline autoplay preload="auto" aria-hidden="true"></video>
   <h1>A pact with <span>your potential.</span></h1>
-  <div class="duo">
-    <a class="tile" href="weight-loss.html"><img src="img/b-kitchen.jpg" alt="" fetchpriority="high" /><video src="img/b-kitchen.mp4" poster="img/b-kitchen.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><h2>Start your <span>weight loss plan</span></h2><div class="go"><span>GLP-1 care, guided by a licensed provider</span><span>&rsaquo;</span></div></a>
-    <a class="tile" href="#demo-assessment"><img src="img/b-swim.jpg" alt="" /><video src="img/b-swim.mp4" poster="img/b-swim.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><h2>Not sure where to start? <span>Find your plan</span></h2><div class="go"><span>Free online assessment</span><span>&rsaquo;</span></div></a>
-  </div>
-  <div class="chips">
-    <a class="chip" href="hormones.html"><b style="font-weight:500">Balance <span>hormones</span></b><img src="img/obj-hormone.jpg" alt="" /><i>&rsaquo;</i></a>
-    <a class="chip" href="peptides.html"><b style="font-weight:500">Explore <span>peptides</span></b><img src="img/obj-peptide.jpg" alt="" /><i>&rsaquo;</i></a>
-    <a class="chip" href="labs.html"><b style="font-weight:500">Know your <span>labs</span></b><img src="img/obj-labs.jpg" alt="" /><i>&rsaquo;</i></a>
-    <a class="chip" href="membership.html"><b style="font-weight:500">Become a <span>member</span></b><img src="img/group.jpg" alt="" style="mix-blend-mode:normal" /><i>&rsaquo;</i></a>
+  <div class="hcards">
+    <a class="hcard a" href="weight-loss.html"><div><b>Start your weight loss plan</b><small>GLP-1 care, guided by a licensed provider</small></div><i aria-hidden="true">&rsaquo;</i></a>
+    <div class="hcard b"><div><b>Not sure where to start?</b><small>Free online assessment</small></div><a class="pill p-lime" href="#demo-assessment">Find my plan</a></div>
   </div>
 </section>
+
+<div class="under">
+  <div class="chips">
+    <a class="chip" href="hormones.html"><b>Balance <span>hormones</span></b><img src="img/s-female.jpg" alt="" /></a>
+    <a class="chip" href="peptides.html"><b>Explore <span>peptides</span></b><img src="img/s-vials.jpg" alt="" /></a>
+    <a class="chip" href="labs.html"><b>Know your <span>labs</span></b><img src="img/s-bloodwork.jpg" alt="" /></a>
+    <a class="chip" href="membership.html"><b>Become a <span>member</span></b><img src="img/s-pro.jpg" alt="" /></a>
+  </div>
+  <div class="trust" aria-label="Why you can trust LifePact">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>LegitScript Certified</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed medical providers</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed pharmacy partner</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>HSA and FSA cards accepted</div>
+  </div>
+</div>
 
 <section class="chap" id="weight-loss">
-  <img src="img/jog.jpg" alt="" loading="lazy" />
-  <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-sage" href="#demo-assessment">Find my plan</a><a class="pill p-glass" href="weight-loss.html">Is this right for me?</a></div></div>
+  <img src="img/s-lifestyle.jpg" alt="" loading="lazy" />
+  <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="weight-loss.html">Is this right for me?</a></div></div>
   <div><h3 class="sub">GLP-1 treatments</h3>
   <div class="rail">
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /></div><div class="row"><h4>Semaglutide</h4><span class="from">from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-white" href="#demo-assessment">Get started</a><a class="pill p-glass" href="product-semaglutide.html">Learn more</a></div></div>
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /></div><div class="row"><h4>Tirzepatide</h4><span class="from">from <b>$329</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-white" href="#demo-assessment">Get started</a><a class="pill p-glass" href="product-tirzepatide.html">Learn more</a></div></div>
-    <div class="gc fact"><div class="tags"><span>Not sure which fits?</span></div><h4>Your provider decides with you</h4><p>They review your labs and history, then decide whether a GLP-1 medication or another approach is right for you.</p></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /></div><div class="row"><h4>Semaglutide</h4><span class="from">from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-semaglutide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /></div><div class="row"><h4>Tirzepatide</h4><span class="from">from <b>$329</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-tirzepatide.html">Learn more</a></div></div>
+    <div class="gc bmi"><div class="tags"><span>30 second BMI check</span></div>
+      <div class="num"><b id="bmiV">28.9</b><span id="bmiC">Overweight</span></div>
+      <label for="hI">Height <b id="hO">5'9"</b></label><input type="range" id="hI" min="56" max="80" value="69" />
+      <label for="wI">Weight <b id="wO">196 lb</b></label><input type="range" id="wI" min="90" max="400" value="196" />
+      <a class="pill p-lime" href="#demo-assessment">Find my plan</a>
+      <p>BMI is a screening estimate, not a diagnosis. A licensed provider decides whether treatment is appropriate.</p></div>
   </div>
-  <p class="fine">Prescription treatment requires a licensed provider's approval. Compounded medications are not reviewed or approved by the FDA. <span class="tbd">LIVE SITE PRICES, 12 DEC</span></p></div>
+  <p class="fine">Prescription treatment requires a licensed provider's approval. Compounded medications are not reviewed or approved by the FDA. Vial images are illustrations. <span class="tbd">LIVE SITE PRICES, 12 DEC</span></p></div>
 </section>
 
-<section class="chap light" id="hormones">
-  <div class="head"><h2>Hormones, back in balance.</h2><div class="btns"><a class="pill p-sage" href="#demo-assessment">Find my plan</a><a class="pill p-glass" href="hormones.html">Is this right for me?</a></div></div>
+<section class="chap sg" id="hormones">
+  <div class="head"><h2>Hormones, back in balance.</h2><div class="btns"><a class="pill p-lime" style="background:#000;color:#fff" href="hormones.html">Is this right for me?</a></div></div>
   <div><h3 class="sub">Hormone therapy, guided by your bloodwork</h3>
   <div class="rail">
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Members only</span></div><div class="pic"><img src="img/men.jpg" alt="" loading="lazy" /></div><div class="row"><h4>TRT for men</h4></div><p>Testosterone replacement therapy</p><div class="acts"><a class="pill p-white" href="#demo-assessment">Get started</a><a class="pill p-glass" href="men.html">Learn more</a></div></div>
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Members only</span></div><div class="pic"><img src="img/women.jpg" alt="" loading="lazy" /></div><div class="row"><h4>HRT for women</h4></div><p>Hormone replacement therapy</p><div class="acts"><a class="pill p-white" href="#demo-assessment">Get started</a><a class="pill p-glass" href="women.html">Learn more</a></div></div>
-    <div class="gc fact"><div class="tags"><span>It's all connected</span></div><h4>One plan, not four</h4><p>Hormones, metabolism, inflammation and blood sugar shape one another, so we read them together.</p></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Members only</span></div><div class="pic"><img src="img/s-male.jpg" alt="A man running across a city street" loading="lazy" /></div><div class="row"><h4>TRT for men</h4></div><p>Testosterone replacement therapy</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="men.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Members only</span></div><div class="pic"><img src="img/s-female.jpg" alt="Women stretching together beside a lake" loading="lazy" style="object-position:50% 30%" /></div><div class="row"><h4>HRT for women</h4></div><p>Hormone replacement therapy</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="women.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span>Step one</span></div><div class="pic"><img src="img/s-bloodwork.jpg" alt="A gloved hand placing a sample tube in a rack" loading="lazy" /></div><div class="row"><h4>Start with your labs</h4></div><p>Hormone care begins with bloodwork, reviewed by a licensed provider.</p><div class="acts" style="grid-template-columns:1fr"><a class="pill p-lime" href="#demo-assessment">Find my plan</a></div><a class="more" href="labs.html">See what our labs measure &rarr;</a></div>
   </div>
   <p class="fine">Hormone therapy is available to members only and requires a licensed provider's approval.</p></div>
 </section>
 
 <section class="chap k" id="peptides">
-  <img src="img/vials.jpg" alt="" loading="lazy" />
-  <div class="head"><h2>Peptides, prescribed. Not sold.</h2><div class="btns"><a class="pill p-sage" href="#demo-assessment">Find my plan</a><a class="pill p-glass" href="peptides.html">Explore peptides</a></div></div>
+  <img src="img/s-vials.jpg" alt="" loading="lazy" />
+  <div class="head"><h2>Peptides, prescribed. Not sold.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="peptides.html">Explore peptides</a></div></div>
   <div><h3 class="sub">Peptides are everywhere right now. Not all of them are equal.</h3>
   <div class="rail">
     <div class="gc fact"><h4>Prescribed, not sold</h4><p>A licensed provider decides which protocol, if any, is right for you.</p></div>
@@ -202,12 +258,22 @@
   <p class="fine">Compounded medications are not reviewed or approved by the FDA.<br /><span class="tbd">TESTING AND PURITY DETAILS FROM LIFEPACT'S PHARMACY</span></p></div>
 </section>
 
-<section class="chap kh" id="labs">
-  <img src="img/bloodwork.jpg" alt="" loading="lazy" />
-  <div class="head" style="padding-bottom:clamp(90px, 15vw, 210px)"><h2>Know your numbers.</h2><div class="btns"><a class="pill p-sage" href="#demo-assessment">Find my plan</a><a class="pill p-glass" href="labs.html">See advanced labs</a></div></div>
+<section class="chap solid" id="labs">
+  <div class="conn">
+    <div>
+      <span class="k">Advanced labs</span>
+      <h2>Know your numbers.</h2>
+      <h3>It's all connected.</h3>
+      <p>Hormones, metabolism, inflammation and blood sugar shape one another. We test all four together, then build one plan around what your results show.</p>
+      <div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="labs.html">See advanced labs</a></div>
+    </div>
+    <div class="venn" role="img" aria-label="Four overlapping circles: hormones, metabolism, inflammation and blood sugar, with you in the centre">
+      <div class="c1">Hormones</div><div class="c2">Metabolism</div><div class="c3">Inflammation</div><div class="c4">Blood sugar</div><b>YOU</b>
+    </div>
+  </div>
 </section>
 
-<section class="sec off" id="membership">
+<section class="sec" id="membership">
   <div class="hd"><h2>Members get more, <span>and pay less.</span></h2><a class="pill p-black" href="membership.html">See membership</a></div>
   <div class="plans">
     <div class="plan"><small>Wellness, Peptides &amp; Weight Loss</small><p class="price">$99<i>/mo</i></p><ul><li>Member pricing on all products</li><li>Provider visits and unlimited provider messaging support included</li><li>Your own wellness advisor</li></ul></div>
@@ -223,44 +289,52 @@
   <p class="note">HRT is available to members only. <span class="tbd">DRAFT PRICING, NOT FINAL</span></p>
 </section>
 
-<section class="sec" id="how">
-  <div class="hd"><h2>Four steps. <span>One plan that's yours.</span></h2></div>
-  <div class="steps">
-    <div class="step"><b class="n">1</b><h3>Take the online assessment</h3><p>A short intake about your goals, your history and how you feel day to day.</p></div>
-    <div class="step"><b class="n">2</b><h3>Get advanced labs</h3><p>Comprehensive testing shows what your hormones, biomarkers and metabolic health are really telling you.</p></div>
-    <div class="step"><b class="n">3</b><h3>Meet your provider</h3><p>A licensed provider reviews your results with you online and builds a plan around your biology.</p></div>
-    <div class="step"><b class="n">4</b><h3>Start, then keep improving</h3><p>Your protocol ships to your door. Your portal keeps your plan, labs and care team in one place.</p></div>
-  </div>
-</section>
+<div class="nmn"><img src="img/s-nmn.jpg" alt="A bottle of LifePact NMN Elite capsules" loading="lazy" /><b>NMN Elite</b><span>LifePact's own daily supplement.</span><a class="pill p-white" href="#demo-supplements">Shop NMN Elite</a></div>
 
 <section class="end">
+  <img src="img/s-athletes.jpg" alt="" loading="lazy" />
   <h2>It's not a quick fix. <span>It's a pact.</span></h2>
   <p>Personalized care that hears you, supports you, and evolves with you.</p>
-  <a class="pill p-sage" href="#demo-assessment">Find my plan</a>
+  <a class="pill p-lime" href="#demo-assessment">Find my plan</a>
 </section>
 </main>
 
 <footer>
+  <div class="signup">
+    <div><h3>Not ready yet?</h3><p>Get LifePact updates by email or text. No pressure.</p></div>
+    <form id="sf" novalidate><input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" /><input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" /><button class="pill p-white" type="submit">Keep me posted</button><small>Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING FROM LIFEPACT</span></small></form>
+  </div>
   <div class="row"><img src="a/lifepact-wordmark.png" alt="LifePact" /><nav aria-label="Footer"><a href="weight-loss.html">Weight loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="membership.html">Membership</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="faq.html">FAQ</a><a href="#demo-supplements">NMN Elite</a><a href="version-a.html">Version A home</a></nav></div>
   <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are fulfilled by a licensed pharmacy partner. Compounded medications are not reviewed or approved by the FDA.</p>
   <p>Content on this site is for education and is not medical advice. Individual results vary.</p>
 </footer>
 <div class="draft">Draft for review &middot; <a href="version-a.html">see version A</a></div>
 <script>
-  // tile videos: play only when on screen, and fade through the still at the loop point
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .2 });
-    document.querySelectorAll(".tile > video").forEach(v => {
-      io.observe(v);
-      v.addEventListener("timeupdate", () => { v.style.opacity = (v.duration && (v.duration - v.currentTime < .5 || v.currentTime < .08)) ? 0 : 1; });
-    });
-  } else document.querySelectorAll(".tile > video").forEach(v => v.remove());
+  // hero film: slowed a little, and faded through the still at the loop point
+  (() => {
+    const v = document.querySelector(".hero > video"); if (!v) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { v.remove(); return; }
+    v.playbackRate = .6; v.addEventListener("loadedmetadata", () => { v.playbackRate = .6; });
+    v.addEventListener("timeupdate", () => { v.style.opacity = (v.duration && (v.duration - v.currentTime < .35 || v.currentTime < .06)) ? 0 : 1; });
+    new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: .1 }).observe(v);
+  })();
+  // BMI check
+  (() => {
+    const h = document.getElementById("hI"), w = document.getElementById("wI"); if (!h || !w) return;
+    const upd = () => {
+      const inch = +h.value, lb = +w.value, bmi = 703 * lb / (inch * inch);
+      document.getElementById("hO").textContent = Math.floor(inch / 12) + "'" + (inch % 12) + '"';
+      document.getElementById("wO").textContent = lb + " lb";
+      document.getElementById("bmiV").textContent = bmi.toFixed(1);
+      document.getElementById("bmiC").textContent = bmi < 18.5 ? "Underweight" : bmi < 25 ? "Healthy weight" : bmi < 30 ? "Overweight" : "Obesity";
+    };
+    h.addEventListener("input", upd); w.addEventListener("input", upd); upd();
+  })();
+  const toast = m => { document.querySelector(".toast")?.remove(); const t = document.createElement("div"); t.className = "toast"; t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); };
+  document.getElementById("sf")?.addEventListener("submit", e => { e.preventDefault(); toast("Draft only: nothing was sent or saved."); });
   document.addEventListener("click", e => {
     const a = e.target.closest('a[href^="#demo-"]'); if (!a) return; e.preventDefault();
-    document.querySelector(".toast")?.remove();
-    const t = document.createElement("div"); t.className = "toast";
-    t.textContent = a.getAttribute("href") === "#demo-supplements" ? "On the real site this opens the NMN Elite page." : "On the real site this opens the free online assessment.";
-    document.body.appendChild(t); setTimeout(() => t.remove(), 3200);
+    toast(a.getAttribute("href") === "#demo-supplements" ? "On the real site this opens the NMN Elite page." : "On the real site this opens the free online assessment.");
   });
 </script>
 </body>
