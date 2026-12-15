@@ -69,11 +69,11 @@
   .chip:hover { background: var(--olive-d); }
   .chip span { color: var(--lime); }
   .chip img { width: 64px; height: 64px; object-fit: cover; border-radius: 14px; margin-left: auto; }
-  .trust { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: var(--pad); border: 1.5px solid var(--olive); border-radius: 20px; }
-  .trust div { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 16px 10px; font-weight: 700; font-size: .9rem; text-align: left; line-height: 1.2; }
-  .trust div + div { border-left: 1.5px solid var(--olive); }
-  .trust svg { flex: none; width: 24px; height: 24px; padding: 5px; border-radius: 50%; background: var(--lime); }
-  @media (max-width: 900px) { .chips { grid-template-columns: 1fr 1fr; } .trust { grid-template-columns: 1fr 1fr; } .trust div { justify-content: flex-start; padding: 13px 14px; font-size: .82rem; } .trust div:nth-child(3) { border-left: 0; } .trust div:nth-child(n+3) { border-top: 1.5px solid var(--olive); } }
+  .trust { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px 10px; margin-top: var(--pad); padding: 14px 6px 4px; }
+  .trust div { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 6px 8px; font-weight: 700; font-size: .92rem; line-height: 1.2; }
+  .trust i { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--lime); color: var(--olive-d); display: grid; place-items: center; }
+  .trust svg { width: 24px; height: 24px; }
+  @media (max-width: 900px) { .chips { grid-template-columns: 1fr 1fr; } .trust { grid-template-columns: 1fr 1fr; padding: 12px 2px 2px; } .trust div { justify-content: flex-start; padding: 6px 8px; font-size: .82rem; gap: 10px; } .trust i { width: 38px; height: 38px; } .trust svg { width: 21px; height: 21px; } }
   @media (max-width: 640px) { .chip { font-size: .84rem; padding: 8px 8px 8px 14px; min-height: 66px; } .chip img { width: 46px; height: 46px; } }
 
   /* chapters: solid olive, sage and black blocks */
@@ -181,7 +181,9 @@
   .signup input::placeholder { color: #c3c7b3; }
   .signup small { flex-basis: 100%; font-size: .72rem; }
   footer .row { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-bottom: 22px; border-bottom: 1px solid rgba(255,255,255,.18); }
-  footer .row img { height: 50px; filter: brightness(0) invert(1); }
+  footer .row .brand { display: flex; align-items: center; gap: 22px; }
+  footer .row .brand > img { height: 50px; filter: brightness(0) invert(1); }
+  footer .lseal img { width: 73px; height: 79px; display: block; }
   footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; color: #fff; font-size: .86rem; font-weight: 500; }
   footer > p { margin-top: 12px; max-width: 110ch; }
   @media (max-width: 760px) { .signup { grid-template-columns: 1fr; } }
@@ -218,7 +220,7 @@
     <a class="chip" href="../membership.html"><b>Become a <span>member</span></b><img src="../img/s-pro.jpg" alt="" /></a>
   </div>
   <div class="trust" aria-label="Why you can trust LifePact">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>LegitScript Certified</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed medical providers</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Licensed pharmacy partner</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>HSA and FSA cards accepted</div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.6-7 9.5-4.1-1.900-7-5.200-7-9.500V6l7-3z"/><path d="M8.800 12.200l2.300 2.300 4.200-4.600"/></svg></i>LegitScript Certified</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M4.500 3H6M14 3h1.500"/><path d="M10 12v2.500a4.500 4.500 0 0 0 9 0V13"/><circle cx="19" cy="11" r="2"/></svg></i>Licensed medical providers</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="8.500" width="19" height="7" rx="3.500" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg></i>Licensed pharmacy partner</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.500" width="18" height="13" rx="2.500"/><path d="M3 10h18M7 14.500h3.500"/></svg></i>HSA and FSA cards accepted</div>
   </div>
 </div>
 
@@ -309,7 +311,7 @@
     <div><h3>Not ready yet?</h3><p>Get LifePact updates by email or text. No pressure.</p></div>
     <form id="sf" novalidate><input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" /><input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" /><button class="pill p-white" type="submit">Keep me posted</button><small>Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING FROM LIFEPACT</span></small></form>
   </div>
-  <div class="row"><img src="../a/lifepact-wordmark.png" alt="LifePact" /><nav aria-label="Footer"><a href="../weight-loss.html">Weight loss</a><a href="../hormones.html">Hormones</a><a href="../peptides.html">Peptides</a><a href="../labs.html">Labs</a><a href="../membership.html">Membership</a><a href="../men.html">Men</a><a href="../women.html">Women</a><a href="../faq.html">FAQ</a><a href="#demo-supplements">NMN Elite</a><a href="../version-a.html">Version A home</a></nav></div>
+  <div class="row"><div class="brand"><img src="../a/lifepact-wordmark.png" alt="LifePact" /><a class="lseal" href="https://www.legitscript.com/websites/?checker_keywords=lifepacthealth.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.lifepacthealth.com"><img src="https://static.legitscript.com/seals/45686811.png" alt="Verify Approval for www.lifepacthealth.com" width="73" height="79" /></a></div><nav aria-label="Footer"><a href="../weight-loss.html">Weight loss</a><a href="../hormones.html">Hormones</a><a href="../peptides.html">Peptides</a><a href="../labs.html">Labs</a><a href="../membership.html">Membership</a><a href="../men.html">Men</a><a href="../women.html">Women</a><a href="../faq.html">FAQ</a><a href="#demo-supplements">NMN Elite</a><a href="../version-a.html">Version A home</a></nav></div>
   <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are fulfilled by a licensed pharmacy partner. Compounded medications are not reviewed or approved by the FDA.</p>
   <p>Content on this site is for education and is not medical advice. Individual results vary.</p>
 </footer>
