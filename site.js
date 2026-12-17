@@ -10,7 +10,7 @@
   const OBJ = { hormone: R + "svc-hormone.jpg", peptide: R + "swim.jpg", labs: R + "bloodwork.jpg", nmn: R + "nmn-stone.jpg", sleep: R + "skin.jpg" };
   const obj = (k) => `<span class="obj photo"><img src="${OBJ[k]}" alt="" loading="lazy"></span>`;
   const PROJ = `<a class="tile proj pep" href="peptides.html"><span><span class="k">Featured peptides</span>Peptide therapy that works as hard as <b>you do</b><small>Support fat loss, improve sleep, strengthen immunity and accelerate recovery.</small></span>${GO}</a>`;
-  const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "#demo-supplements";
+  const WL = "weight-loss.html", HO = "hormones.html", PE = "peptides.html", LA = "labs.html", NM = "supplements.html";
   const GOALS = {
     all: { big: [["Lose", "weight", "GLP-1 medications and metabolic support", R + "jog.jpg", WL], ["Balance your", "hormones", "TRT for men, HRT for women", R + "kitchen.jpg", HO]],
            small: [["Get more", "energy", "hormone", HO], ["Recover", "faster", "peptide", PE], ["Know your", "numbers", "labs", LA], ["Age", "well", "nmn", NM]] },
@@ -135,3 +135,11 @@
     st.addEventListener("pointerleave", () => { s.style.transform = ""; });
   }
 })();
+
+// phone menu: closes on a tap outside, on Escape and after picking a page
+if (!window.__lpMenu) {
+  window.__lpMenu = true;
+  const shut = (keep) => document.querySelectorAll(".hb-menu[open]").forEach((d) => { if (d !== keep) d.open = false; });
+  document.addEventListener("click", (e) => shut(e.target.closest(".hb-sheet a") ? null : e.target.closest(".hb-menu")));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const s = document.querySelector(".hb-menu[open] summary"); shut(); s && s.focus(); } });
+}
