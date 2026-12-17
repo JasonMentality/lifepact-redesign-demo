@@ -109,3 +109,22 @@
 
   $$(".planopt").forEach((b) => b.addEventListener("click", () => $$(".planopt").forEach((x) => x.setAttribute("aria-checked", x === b))));
 })();
+
+(() => {
+  // product page: pick an option, the two prices follow
+  const box = document.querySelector(".sizes2[role=radiogroup]");
+  if (box) box.addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-checked", x === b));
+    document.querySelector("[data-mp]").textContent = b.dataset.m; document.querySelector("[data-np]").textContent = b.dataset.n;
+    const p = document.querySelector(".pbox .pm b"); p.classList.remove("bump"); void p.offsetWidth; p.classList.add("bump");
+  });
+  // the pack leans gently toward the pointer
+  const st = document.querySelector("[data-tilt]");
+  if (st && matchMedia("(hover:hover) and (prefers-reduced-motion: no-preference)").matches) {
+    const s = st.querySelector(".stage");
+    s.style.transition = "transform .5s ease-out"; s.style.willChange = "transform";
+    st.addEventListener("pointermove", (e) => { const r = st.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; s.style.transform = `scale(1.05) translate(${x * -14}px, ${y * -14}px)`; });
+    st.addEventListener("pointerleave", () => { s.style.transform = ""; });
+  }
+})();

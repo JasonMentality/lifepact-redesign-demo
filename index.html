@@ -186,6 +186,23 @@
   .draft a { text-decoration: underline; }
   @media (max-width: 700px) { .draft { display: none; } }
   .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #000; color: #fff; padding: 12px 18px; border-radius: 12px; font-size: .86rem; z-index: 60; max-width: 90vw; border: 1px solid #444; }
+  .stage { position: absolute; inset: 0; overflow: hidden; background: var(--deep); border-radius: inherit; display: grid; place-items: center; isolation: isolate; }
+  .stage .bg { position: absolute; inset: -12%; width: 124%; height: 124%; max-width: none; object-fit: cover; z-index: -2; filter: brightness(1.18) saturate(1.1); animation: drift 26s ease-in-out infinite alternate; }
+  .stage .bg.two { z-index: -1; mix-blend-mode: soft-light; opacity: .75; animation: drift2 19s ease-in-out infinite alternate; }
+  .stage::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(60% 50% at 50% 48%, transparent 0, color-mix(in srgb, var(--deep) 32%, transparent) 100%); }
+  @keyframes drift { from { transform: scale(1) rotate(0) translate(-2%, -1%); } to { transform: scale(1.18) rotate(7deg) translate(3%, 3%); } }
+  @keyframes drift2 { from { transform: scale(-1.1, 1.1) rotate(8deg); } to { transform: scale(-1.35, 1.35) rotate(-10deg) translate(-4%, 4%); } }
+  @keyframes bob { from { transform: translateY(-1.6%) rotate(-7deg); } to { transform: translateY(1.8%) rotate(-3.5deg); } }
+  .pack { position: relative; display: block; height: 78%; container-type: size; filter: drop-shadow(0 26px 26px rgba(0,0,0,.42)); animation: bob 5.5s ease-in-out infinite alternate; }
+  .pack.vial { aspect-ratio: 434/1000; } .pack.oil { aspect-ratio: 437/1000; } .pack.caps { aspect-ratio: 517/1000; } .pack.cream { aspect-ratio: 341/1000; } .pack.jar { aspect-ratio: 495/1000; } .nb { white-space: nowrap; }
+  .pack img { width: 100%; height: 100%; }
+  .pack .lab { position: absolute; left: 6%; right: 6%; top: 43%; bottom: 14%; display: flex; flex-direction: column; justify-content: space-between; color: #23281b; text-align: left; padding: 4cqw 3cqw; }
+  .pack.oil .lab { top: 40%; bottom: 12%; } .pack.caps .lab { top: 36%; bottom: 16%; } .pack.cream .lab { top: 45%; bottom: 10%; } .pack.jar .lab { top: 36%; bottom: 13%; }
+  .lab i { font: 600 7cqw/1 "Encode Sans Expanded", sans-serif; letter-spacing: .02em; text-transform: lowercase; }
+  .lab b { font: 800 14cqw/1.08 "Encode Sans Expanded", sans-serif; letter-spacing: -.03em; }
+  .lab b.s { font-size: 10.6cqw; } .lab b.xs { font-size: 10cqw; }
+  .lab em { font: 600 5.6cqw/1 Inter, sans-serif; border-top: max(1px, .8cqw) solid currentColor; padding-top: 3cqw; }
+  .gc .pic.col { position: relative; } .gc .pic.col .stage .bg { position: absolute; width: 124%; height: 124%; } .gc .pic.col .pack { height: 88%; } @media (prefers-reduced-motion: reduce) { .stage .bg, .pack { animation: none !important; } }
 </style>
 </head>
 <body>
@@ -224,8 +241,8 @@
   <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="weight-loss.html">Is this right for me?</a></div></div>
   <div><h3 class="sub">GLP-1 treatments</h3>
   <div class="rail">
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /></div><div class="row"><h4>Semaglutide</h4><span class="from">from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-semaglutide.html">Learn more</a></div></div>
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /></div><div class="row"><h4>Tirzepatide</h4><span class="from">from <b>$329</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-tirzepatide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage "><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><i>LifePact</i><b class="s">Semaglutide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Semaglutide</h4><span class="from">members from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-semaglutide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage "><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><i>LifePact</i><b class="s">Tirzepatide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Tirzepatide</h4><span class="from">members from <b>$199</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-tirzepatide.html">Learn more</a></div></div>
     <div class="gc bmi"><div class="tags"><span>30 second BMI check</span></div>
       <div class="num"><b id="bmiV">28.9</b><span id="bmiC">Overweight</span></div>
       <label for="hI">Height <b id="hO">5'9"</b></label><input type="range" id="hI" min="56" max="80" value="69" />
