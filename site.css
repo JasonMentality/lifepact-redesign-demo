@@ -730,7 +730,8 @@
   .stage { position: absolute; inset: 0; overflow: hidden; background: var(--deep); border-radius: inherit; display: grid; place-items: center; isolation: isolate; }
   .stage .bg { position: absolute; inset: -12%; width: 124%; height: 124%; max-width: none; object-fit: cover; z-index: -2; filter: brightness(1.18) saturate(1.1); animation: drift 26s ease-in-out infinite alternate; }
   .stage .bg.two { z-index: -1; mix-blend-mode: soft-light; opacity: .75; animation: drift2 19s ease-in-out infinite alternate; }
-  .stage::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(60% 50% at 50% 48%, transparent 0, color-mix(in srgb, var(--deep) 32%, transparent) 100%); }
+  .stage::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(60% 50% at 50% 48%, transparent 0, color-mix(in srgb, var(--deep) 32%, transparent) 100%); }
+  .stage.live .bg, .pend .bg { inset: 0 !important; width: 100% !important; height: 100% !important; animation: none !important; } .stage .vid, .pend .vid { z-index: -1; pointer-events: none; }
   @keyframes drift { from { transform: scale(1) rotate(0) translate(-2%, -1%); } to { transform: scale(1.18) rotate(7deg) translate(3%, 3%); } }
   @keyframes drift2 { from { transform: scale(-1.1, 1.1) rotate(8deg); } to { transform: scale(-1.35, 1.35) rotate(-10deg) translate(-4%, 4%); } }
   @keyframes bob { from { transform: translateY(-1.6%) rotate(-7deg); } to { transform: translateY(1.8%) rotate(-3.5deg); } }
@@ -787,4 +788,4 @@
   }
   @media (max-width: 700px) { #treatments .pc.v2 { grid-template-columns: 112px 1fr; padding: 10px; gap: 10px; } #treatments .pc.v2 .pv { height: 112px; } #treatments .pc.v2 .t { padding: 0; } #treatments .pc.v2 .acts { padding: 0; } #treatments .stage.mini .pack { height: 122%; margin-top: 7px; } #treatments .pgroup { margin-top: 16px; } #treatments .gh { margin-bottom: 10px; }
     .pc.v2 .pv { height: 150px; } .pbox > div { padding: 16px; } .sizes2 > * { padding: 9px 14px; font-size: .86rem; } }
-  @media (prefers-reduced-motion: reduce) { .stage .bg, .stage .bg.two, .pack, .pmq > div, .pend .bg { animation: none !important; } .pack { transform: rotate(-5deg); } }
+  @media (prefers-reduced-motion: reduce) { .vid { display: none; } .stage .bg, .stage .bg.two, .pack, .pmq > div, .pend .bg { animation: none !important; } .pack { transform: rotate(-5deg); } }

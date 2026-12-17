@@ -119,6 +119,13 @@
     document.querySelector("[data-mp]").textContent = b.dataset.m; document.querySelector("[data-np]").textContent = b.dataset.n;
     const p = document.querySelector(".pbox .pm b"); p.classList.remove("bump"); void p.offsetWidth; p.classList.add("bump");
   });
+  // moving backgrounds: play only while on screen, never when the visitor asked for less motion
+  const vids = [...document.querySelectorAll(".vid")];
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) vids.forEach((v) => { v.removeAttribute("autoplay"); v.pause(); });
+  else if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { rootMargin: "120px" });
+    vids.forEach((v) => { v.muted = true; io.observe(v); });
+  }
   // the pack leans gently toward the pointer
   const st = document.querySelector("[data-tilt]");
   if (st && matchMedia("(hover:hover) and (prefers-reduced-motion: no-preference)").matches) {
