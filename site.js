@@ -143,3 +143,30 @@ if (!window.__lpMenu) {
   document.addEventListener("click", (e) => shut(e.target.closest(".hb-sheet a") ? null : e.target.closest(".hb-menu")));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const s = document.querySelector(".hb-menu[open] summary"); shut(); s && s.focus(); } });
 }
+
+// NMN Elite page: photo gallery, supply picker, sticky buy bar
+(() => {
+  const root = document.querySelector(".nm"); if (!root) return;
+  const main = root.querySelector("#nmMain"), thumbs = [...root.querySelectorAll(".nm-gal .thumbs button")];
+  thumbs.forEach((t) => t.addEventListener("click", () => {
+    thumbs.forEach((x) => x.setAttribute("aria-pressed", x === t));
+    main.src = t.dataset.src; main.alt = t.dataset.alt; main.style.objectPosition = t.dataset.pos;
+  }));
+  const packs = [...root.querySelectorAll(".nm-pack")];
+  const pick = (b) => {
+    packs.forEach((x) => x.setAttribute("aria-checked", x === b));
+    root.querySelectorAll("[data-nm-price]").forEach((e) => { e.textContent = b.dataset.p; });
+    root.querySelectorAll("[data-nm-count]").forEach((e) => { e.textContent = b.dataset.n + (b.dataset.n === "1" ? " bottle" : " bottles"); });
+  };
+  packs.forEach((b, i) => {
+    b.addEventListener("click", () => pick(b));
+    b.addEventListener("keydown", (e) => { const d = e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : e.key === "ArrowUp" || e.key === "ArrowLeft" ? -1 : 0; if (!d) return; e.preventDefault(); const n = packs[(i + d + packs.length) % packs.length]; n.focus(); pick(n); });
+  });
+  const bar = root.querySelector("#nmBar"), go = root.querySelector("#nmGo"), end = root.querySelector(".nm-end");
+  if (bar && go && "IntersectionObserver" in window) {
+    bar.hidden = false; let goSeen = true, endSeen = false;
+    const set = () => bar.classList.toggle("on", !goSeen && !endSeen && scrollY > 300);
+    new IntersectionObserver((es) => { goSeen = es[0].isIntersecting; set(); }).observe(go);
+    if (end) new IntersectionObserver((es) => { endSeen = es[0].isIntersecting; set(); }).observe(end);
+  }
+})();
