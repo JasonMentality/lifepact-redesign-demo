@@ -197,7 +197,7 @@
   .pack { position: relative; display: block; height: 78%; container-type: size; filter: drop-shadow(0 26px 26px rgba(0,0,0,.42)); animation: bob 5.5s ease-in-out infinite alternate; }
   .pack.vial { aspect-ratio: 434/1000; } .pack.oil { aspect-ratio: 437/1000; } .pack.caps { aspect-ratio: 517/1000; } .pack.cream { aspect-ratio: 341/1000; } .pack.jar { aspect-ratio: 495/1000; } .nb { white-space: nowrap; }
   .pack img { width: 100%; height: 100%; }
-  .pack .lab { position: absolute; left: 6%; right: 6%; top: 43%; bottom: 14%; display: flex; flex-direction: column; justify-content: space-between; color: #23281b; text-align: left; padding: 4cqw 3cqw; }
+  .pack .lab { position: absolute; left: 6%; right: 6%; top: 43%; bottom: 14%; display: flex; flex-direction: column; justify-content: space-between; color: #23281b; /* no company name or logo on any pack: compliance rule from LifePact */ text-align: left; padding: 4cqw 3cqw; }
   .pack.oil .lab { top: 40%; bottom: 12%; } .pack.caps .lab { top: 36%; bottom: 16%; } .pack.cream .lab { top: 45%; bottom: 10%; } .pack.jar .lab { top: 36%; bottom: 13%; }
   .lab i { font: 600 7cqw/1 "Encode Sans Expanded", sans-serif; letter-spacing: .02em; text-transform: lowercase; }
   .lab b { font: 800 14cqw/1.08 "Encode Sans Expanded", sans-serif; letter-spacing: -.03em; }
@@ -253,12 +253,12 @@
 <div class="under">
   <div class="chips">
     <a class="chip" href="hormones.html"><b>Balance <span>hormones</span></b><img src="img/s-female.jpg" alt="" /></a>
-    <a class="chip" href="peptides.html"><b>Explore <span>peptides</span></b><img src="img/s-vials.jpg" alt="" /></a>
+    <a class="chip" href="peptides.html"><b>Explore <span>peptides</span></b><img src="img/obj-peptide.jpg" alt="" /></a>
     <a class="chip" href="labs.html"><b>Know your <span>labs</span></b><img src="img/s-bloodwork.jpg" alt="" /></a>
     <a class="chip" href="membership.html"><b>Become a <span>member</span></b><img src="img/s-pro.jpg" alt="" /></a>
   </div>
   <div class="trust" aria-label="Why you can trust LifePact">
-    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.6-7 9.5-4.1-1.900-7-5.200-7-9.500V6l7-3z"/><path d="M8.800 12.200l2.300 2.300 4.200-4.600"/></svg></i>LegitScript Certified</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M4.500 3H6M14 3h1.500"/><path d="M10 12v2.500a4.500 4.500 0 0 0 9 0V13"/><circle cx="19" cy="11" r="2"/></svg></i>Licensed medical providers</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="8.500" width="19" height="7" rx="3.500" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg></i>Licensed pharmacy partner</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.500" width="18" height="13" rx="2.500"/><path d="M3 10h18M7 14.500h3.500"/></svg></i>HSA and FSA cards accepted</div>
+    <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.6-7 9.5-4.1-1.900-7-5.200-7-9.500V6l7-3z"/><path d="M8.800 12.200l2.300 2.300 4.200-4.600"/></svg></i>LegitScript Certified</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M4.500 3H6M14 3h1.500"/><path d="M10 12v2.500a4.500 4.500 0 0 0 9 0V13"/><circle cx="19" cy="11" r="2"/></svg></i>Licensed medical providers</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="8.500" width="19" height="7" rx="3.500" transform="rotate(-45 12 12)"/><path d="M9.200 9.200l5.600 5.600"/></svg></i>U.S. 503A licensed pharmacies</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.500" width="18" height="13" rx="2.500"/><path d="M3 10h18M7 14.500h3.500"/></svg></i>HSA and FSA cards accepted</div>
   </div>
 </div>
 
@@ -267,8 +267,8 @@
   <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="weight-loss.html">Is this right for me?</a></div></div>
   <div><h3 class="sub">GLP-1 treatments</h3>
   <div class="rail">
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage still"><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><i>LifePact</i><b class="s">Semaglutide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Semaglutide</h4><span class="from">members from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-semaglutide.html">Learn more</a></div></div>
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage still"><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><i>LifePact</i><b class="s">Tirzepatide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Tirzepatide</h4><span class="from">members from <b>$199</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-tirzepatide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage still"><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><b class="s">Semaglutide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Semaglutide</h4><span class="from">members from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-semaglutide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic col" style="--deep:#0b3f43;--tint:#dcefec;--acc:#9be6d6"><div class="stage still"><img class="bg" src="img/w-teal.jpg" alt="" /><img class="bg two" src="img/w-teal.jpg" alt="" /><span class="pack vial "><img src="img/p-vial.webp" alt="" loading="lazy" /><span class="lab" aria-hidden="true"><b class="s">Tirzepatide</b><em>Rx only</em></span></span></div></div><div class="row"><h4>Tirzepatide</h4><span class="from">members from <b>$199</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="product-tirzepatide.html">Learn more</a></div></div>
     <div class="gc bmi"><div class="tags"><span>30 second BMI check</span></div>
       <div class="num"><b id="bmiV">28.9</b><span id="bmiC">Overweight</span></div>
       <label for="hI">Height <b id="hO">5'9"</b></label><input type="range" id="hI" min="56" max="80" value="69" />
@@ -291,12 +291,12 @@
 </section>
 
 <section class="chap k" id="peptides">
-  <img src="img/s-vials.jpg" alt="" loading="lazy" />
+  <img src="img/tubes.jpg" alt="" loading="lazy" />
   <div class="head"><h2>Peptides, prescribed. Not sold.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="peptides.html">Explore peptides</a></div></div>
   <div><h3 class="sub">Peptides are everywhere right now. Not all of them are equal.</h3>
   <div class="rail">
     <div class="gc fact"><h4>Prescribed, not sold</h4><p>A licensed provider decides which protocol, if any, is right for you.</p></div>
-    <div class="gc fact"><h4>Filled by a licensed pharmacy</h4><p>Prescriptions are fulfilled through our licensed compounding pharmacy partner.</p></div>
+    <div class="gc fact"><h4>U.S. 503A licensed pharmacies</h4><p>Prescriptions are filled exclusively by U.S.-based 503A licensed pharmacies.</p></div>
     <div class="gc fact"><h4>Guided by your labs</h4><p>Your protocol starts from your bloodwork and is monitored and fine-tuned over time.</p></div>
     <div class="gc fact"><h4>LegitScript Certified</h4><p>Our certification is always available to confirm.</p></div>
   </div>
@@ -350,7 +350,7 @@
     <form id="sf" novalidate><input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" /><input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" /><button class="pill p-white" type="submit">Keep me posted</button><small>Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING FROM LIFEPACT</span></small></form>
   </div>
   <div class="row"><div class="brand"><img src="a/lifepact-wordmark.png" alt="LifePact" /><a class="lseal" href="https://www.legitscript.com/websites/?checker_keywords=lifepacthealth.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.lifepacthealth.com"><img src="https://static.legitscript.com/seals/45686811.png" alt="Verify Approval for www.lifepacthealth.com" width="73" height="79" /></a></div><nav aria-label="Footer"><a href="weight-loss.html">Weight loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="membership.html">Membership</a><a href="men.html">Men</a><a href="women.html">Women</a><a href="faq.html">FAQ</a><a href="supplements.html">NMN Elite</a><a href="version-a.html">Version A home</a></nav></div>
-  <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are fulfilled by a licensed pharmacy partner. Compounded medications are not reviewed or approved by the FDA.</p>
+  <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are filled exclusively by U.S.-based 503A licensed pharmacies. Compounded medications are not reviewed or approved by the FDA.</p>
   <p>Content on this site is for education and is not medical advice. Individual results vary.</p>
 </footer>
 <div class="draft">Draft for review &middot; <a href="version-a.html">see version A</a></div>
