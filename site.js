@@ -144,6 +144,29 @@ if (!window.__lpMenu) {
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const s = document.querySelector(".hb-menu[open] summary"); shut(); s && s.focus(); } });
 }
 
+(() => {
+  // patient reviews: a new one every 3 seconds; waits while the pointer or keyboard focus is on it
+  document.querySelectorAll("[data-rv]").forEach((box) => {
+    const figs = [...box.querySelectorAll(".rv-s figure")], dots = [...box.querySelectorAll(".rv-dots button")], n = box.querySelector(".rv-n");
+    if (figs.length < 2) return;
+    let i = 0, hold = false, t;
+    const show = (k) => {
+      i = (k + figs.length) % figs.length;
+      figs.forEach((f, j) => { f.classList.toggle("on", j === i); j === i ? f.removeAttribute("aria-hidden") : f.setAttribute("aria-hidden", "true"); });
+      dots.forEach((d, j) => d.classList.toggle("on", j === i));
+      if (n) n.textContent = (i + 1) + " / " + figs.length;
+    };
+    const start = () => { clearInterval(t); t = setInterval(() => { if (!hold && !document.hidden) show(i + 1); }, 3000); };
+    dots.forEach((d, j) => d.addEventListener("click", () => { show(j); start(); }));
+    const p = box.querySelector("[data-rv-prev]"), x = box.querySelector("[data-rv-next]");
+    if (p) p.addEventListener("click", () => { show(i - 1); start(); });
+    if (x) x.addEventListener("click", () => { show(i + 1); start(); });
+    box.addEventListener("pointerenter", () => { hold = true; }); box.addEventListener("pointerleave", () => { hold = false; });
+    box.addEventListener("focusin", () => { hold = true; }); box.addEventListener("focusout", () => { hold = false; });
+    start();
+  });
+})();
+
 // NMN Elite page: photo gallery, supply picker, sticky buy bar
 (() => {
   const root = document.querySelector(".nm"); if (!root) return;

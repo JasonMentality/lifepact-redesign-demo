@@ -228,6 +228,23 @@
   .hb a:focus-visible, .hb summary:focus-visible { outline: 3px solid #59614b; outline-offset: 2px; }
   @media (max-width: 1100px) { .hb nav, .hb .hb-login { display: none; } .hb .hb-menu { display: block; } }
   @media (max-width: 700px) { .tb { height: 36px; font-size: clamp(11px, 3.3vw, 13px); } .tb a { display: none; } }
+
+  .rv-b { display: inline-flex; align-items: center; gap: 6px; background: #cfe59b; color: #1c2114; font-size: .72rem; font-weight: 700; padding: 5px 11px 5px 8px; border-radius: 999px; white-space: nowrap; letter-spacing: .01em; } .rv-b svg { width: 15px; height: 15px; flex: none; }
+  .rv-s { display: grid; } .rv-s figure { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .55s ease, visibility 0s .55s; } .rv-s figure.on { opacity: 1; visibility: visible; transition: opacity .55s ease; } .rv-s blockquote { margin: 0; }
+  .rv-dots { display: flex; gap: 6px; align-items: center; } .rv-dots button { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 4px; background: #fff; opacity: .4; cursor: pointer; transition: width .3s, opacity .3s; position: relative; } .rv-dots button::after { content: ""; position: absolute; inset: -9px -3px; } .rv-dots button.on { width: 18px; opacity: 1; }
+  .pstage .chip.c2 { bottom: auto; top: 18px; }
+  .rvG { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 5; background: rgba(22,26,18,.46); -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); border: 1px solid rgba(255,255,255,.24); border-radius: 22px; padding: 16px 20px 18px; color: #fff; text-align: left; }
+  .rvG .rv-h { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; } .rvG blockquote { font-size: 1rem; line-height: 1.42; font-weight: 500; } .rvG figcaption { margin-top: 10px; font-size: .8rem; } .rvG figcaption span { opacity: .78; }
+  .rvL { margin-top: 14px; padding: 13px 16px; border-radius: 16px; background: var(--deep, #3f4634); color: #fff; font-size: .88rem; line-height: 1.4; display: flex; gap: 12px; align-items: center; } .rvL q { quotes: none; flex: 1; } .rvL b { white-space: nowrap; font-size: .78rem; color: var(--acc, #cfe59b); }
+  .rvC { background: #3f4634; color: #fff; padding: clamp(26px, 3.6vw, 46px) 0; margin: var(--bpad, 14px); border-radius: var(--brad, 32px); }
+  .rvC .rv-w { max-width: 1150px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
+  .rvC .rv-hd { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-bottom: 18px; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,.18); }
+  .rvC .rv-hl { display: flex; align-items: center; gap: 14px; font-size: .86rem; line-height: 1.4; color: #e6e8dc; } .rvC .rv-hl .rv-b { font-size: .8rem; padding: 7px 14px 7px 10px; } .rvC .rv-hl .rv-b svg { width: 17px; height: 17px; }
+  .rv-nav { display: flex; gap: 8px; align-items: center; flex: none; } .rv-nav button { width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid currentColor; background: none; color: inherit; display: grid; place-items: center; cursor: pointer; } .rv-nav button:hover { background: rgba(255,255,255,.12); } .rv-nav svg { width: 18px; height: 18px; } .rv-nav [data-rv-prev] svg { transform: rotate(180deg); } .rv-nav i { font-style: normal; font-size: .8rem; font-weight: 600; margin-right: 6px; opacity: .7; white-space: nowrap; }
+  .rvC blockquote { font-size: clamp(1.08rem, 1.9vw, 1.5rem); line-height: 1.38; font-weight: 500; max-width: 920px; letter-spacing: -.01em; } .rvC blockquote em { font-style: normal; color: #cfe59b; } .rvC figcaption { margin-top: 12px; font-size: .86rem; } .rvC figcaption span { opacity: .72; } .rvC .rv-fp { font-size: .72rem; opacity: .6; margin: 10px 0 0; text-align: left; }
+  @media (max-width: 960px) { .pstage:has(.rvG) { height: calc(88vw + 150px); max-height: 680px; min-height: 480px; } .pstage:has(.rvG) .stage { padding-bottom: 160px; } .rvG { left: 12px; right: 12px; bottom: 12px; padding: 13px 15px 14px; border-radius: 18px; } .rvG blockquote { font-size: .9rem; } .chip.c2 { top: 18px; right: 18px; } }
+  @media (max-width: 700px) { .rvC .rv-hd { flex-wrap: wrap; gap: 12px; } .rvC .rv-hl { flex-direction: column; align-items: flex-start; gap: 10px; flex: 1 1 100%; } .rvC .rv-nav { margin-left: auto; } .rvL { flex-wrap: wrap; gap: 6px 10px; } .rvL q { flex: 1 1 100%; } }
+  @media (prefers-reduced-motion: reduce) { .rv-s figure, .rv-s figure.on { transition: none; } }
 </style>
 </head>
 <body>
@@ -262,6 +279,7 @@
   </div>
 </div>
 
+<section class="rvC" data-rv aria-label="Verified patient reviews"><div class="rv-w"><div class="rv-hd"><div class="rv-hl"><span class="rv-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.700-7-5.500-7-10V6z"/><path d="M9 12l2.200 2.200L15.500 10"/></svg>Verified patient reviews</span><span>Every review comes from a real LifePact patient, confirmed by our team and shared with their permission.</span></div><div class="rv-nav"><i class="rv-n">1 / 5</i><button type="button" data-rv-prev aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><button type="button" data-rv-next aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div><div class="rv-s"><figure class="on"><blockquote>&ldquo;I can honestly say that LifePact changed my life and that I have truly never felt better. <em>My bloodwork is perfect and my energy is at a great level.</em>&rdquo;</blockquote><figcaption><b>Michael M</b> <span>37, FL &middot; Real LifePact patient</span></figcaption></figure><figure aria-hidden="true"><blockquote>&ldquo;The LifePact team sat down with me, reviewed my blood work, and together we came up with a strategy. &hellip; <em>It's nice to be winning again.</em>&rdquo;</blockquote><figcaption><b>Justin H</b> <span>47, FL &middot; Real LifePact patient</span></figcaption></figure><figure aria-hidden="true"><blockquote>&ldquo;Their personalized approach, knowledge, and genuine support has made me feel <em>heard, understood, and empowered</em>.&rdquo;</blockquote><figcaption><b>Brooke S</b> <span>51, NY &middot; Real LifePact patient</span></figcaption></figure><figure aria-hidden="true"><blockquote>&ldquo;This journey has been about so much more than improving my health. It's about embracing a better quality of life, feeling empowered, and <em>becoming the best version of myself</em>.&rdquo;</blockquote><figcaption><b>Lucy C</b> <span>48, CA &middot; Real LifePact patient</span></figcaption></figure><figure aria-hidden="true"><blockquote>&ldquo;Excellent products, outstanding customer service, and ownership that truly values their customers. <em>I highly recommend them!</em>&rdquo;</blockquote><figcaption><b>Marc Y</b> <span>46, FL &middot; Real LifePact patient</span></figcaption></figure></div><p class="rv-fp">Individual results vary.</p></div></section>
 <section class="chap" id="weight-loss">
   <img src="img/lp-petri.jpg" alt="" loading="lazy" />
   <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="weight-loss.html">Is this right for me?</a></div></div>
@@ -362,6 +380,29 @@ if (!window.__lpMenu) {
   document.addEventListener("click", (e) => shut(e.target.closest(".hb-sheet a") ? null : e.target.closest(".hb-menu")));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const s = document.querySelector(".hb-menu[open] summary"); shut(); s && s.focus(); } });
 }
+
+(() => {
+  // patient reviews: a new one every 3 seconds; waits while the pointer or keyboard focus is on it
+  document.querySelectorAll("[data-rv]").forEach((box) => {
+    const figs = [...box.querySelectorAll(".rv-s figure")], dots = [...box.querySelectorAll(".rv-dots button")], n = box.querySelector(".rv-n");
+    if (figs.length < 2) return;
+    let i = 0, hold = false, t;
+    const show = (k) => {
+      i = (k + figs.length) % figs.length;
+      figs.forEach((f, j) => { f.classList.toggle("on", j === i); j === i ? f.removeAttribute("aria-hidden") : f.setAttribute("aria-hidden", "true"); });
+      dots.forEach((d, j) => d.classList.toggle("on", j === i));
+      if (n) n.textContent = (i + 1) + " / " + figs.length;
+    };
+    const start = () => { clearInterval(t); t = setInterval(() => { if (!hold && !document.hidden) show(i + 1); }, 3000); };
+    dots.forEach((d, j) => d.addEventListener("click", () => { show(j); start(); }));
+    const p = box.querySelector("[data-rv-prev]"), x = box.querySelector("[data-rv-next]");
+    if (p) p.addEventListener("click", () => { show(i - 1); start(); });
+    if (x) x.addEventListener("click", () => { show(i + 1); start(); });
+    box.addEventListener("pointerenter", () => { hold = true; }); box.addEventListener("pointerleave", () => { hold = false; });
+    box.addEventListener("focusin", () => { hold = true; }); box.addEventListener("focusout", () => { hold = false; });
+    start();
+  });
+})();
 
   // hero film: real speed; two copies cross-fade into each other so the loop has no jump or blink
   (() => {
