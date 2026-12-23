@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Home (version A) | LifePact redesign draft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Encode+Sans+Expanded:wght@500;600;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="site.css?d45df768" />
+</head>
+<body>
+<div class="tb"><span>Free online assessment, reviewed by a licensed provider</span><a href="#demo-assessment">Find my plan</a></div>
+<header class="hb"><div class="hb-in">
+  <a class="hb-logo" href="index.html" aria-label="LifePact home"><img src="a/lifepact-wordmark.png" alt="LifePact" /></a>
+  <nav aria-label="Main"><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="membership.html">Membership</a><a href="supplements.html">Supplements</a><a href="men.html">Men</a><a href="women.html">Women</a></nav>
+  <div class="hb-r"><a class="hb-login" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a><a class="hb-go" href="#demo-assessment">Find my plan</a>
+    <details class="hb-menu"><summary aria-label="Menu"><span class="ic" aria-hidden="true"><i></i><i></i><i></i></span></summary><div class="hb-sheet"><a href="index.html" aria-current="page">Home</a><a href="weight-loss.html">Weight Loss</a><a href="hormones.html">Hormones</a><a href="peptides.html">Peptides</a><a href="labs.html">Labs</a><a href="membership.html">Membership</a><a href="supplements.html">Supplements</a><a href="men.html">Men</a><a href="women.html">Women</a><a class="hb-sl" href="http://lifepactportal.com/account" target="_blank" rel="noopener">Log in</a></div></details></div>
+</div></header>
+<div class="hero"><div class="hero-full">
+  <img src="img/hero.jpg" alt="A woman and a man running on a trail" fetchpriority="high" />
+  <div class="wrap">
+    <h1>It's not a quick fix. It's a <em class="ac">pact</em> with your potential.</h1>
+    <p class="sub">Care built around your biology, prescribed by licensed providers and delivered to your door.</p>
+    <div class="cta"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="assure"><b>Free online assessment.</b> A licensed provider decides if treatment is right for you.</p></div>
+  </div>
+</div></div>
+
+<div class="trust"><div class="wrap"><ul>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>LegitScript Certified</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Licensed medical providers</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>U.S. 503A licensed pharmacies</li>
+  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>HSA and FSA cards accepted</li>
+</ul></div></div>
+
+<section class="d olive" id="connected"><div class="wrap conn">
+  <div class="copy">
+    <span class="label">The whole picture</span>
+    <h2 style="margin-top:10px">It's all <em class="ac">connected.</em></h2>
+    <p class="lede">Hormones, metabolism, inflammation and blood sugar shape one another. We look at all four together, then build one plan around you.</p>
+  </div>
+  <div class="venn pic" role="group" aria-label="Four connected systems: hormones, metabolism, inflammation and blood sugar, with you in the centre">
+    <button class="c1" aria-pressed="true" data-k="hormones">Hormones</button>
+    <button class="c2" aria-pressed="false" data-k="metabolism">Metabolism</button>
+    <button class="c3" aria-pressed="false" data-k="inflammation">Inflammation</button>
+    <button class="c4" aria-pressed="false" data-k="sugar">Blood sugar</button>
+    <span class="you">YOU</span>
+  </div>
+  <div class="detail" aria-live="polite"><b id="connT">Hormones</b><p id="connP">Hormones carry signals for energy, mood, sleep and strength. Our labs read them alongside everything else, not on their own.</p>
+    <a class="more" href="labs.html">See what our labs measure <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div></section>
+
+<section id="goals"><div class="wrap">
+  <div class="goals-head">
+    <div><span class="label">Services</span><h2 style="margin-top:10px">Your best <em class="ac">starts here.</em></h2><p class="lede">Pick what you want to work on. We'll show you where to begin.</p></div>
+    <div class="seg" role="group" aria-label="Show goals for"><button aria-pressed="true" data-a="all">Everyone</button><button aria-pressed="false" data-a="men">Men</button><button aria-pressed="false" data-a="women">Women</button></div>
+  </div>
+  <div class="goals" id="goalGrid"></div>
+  <div class="subhead" id="treatments"><span class="label">Weight loss</span><h3>GLP-1 treatments, prescribed only if a licensed provider decides it's right for you.</h3></div>
+  <div class="grid3">
+    <div class="prod"><div class="ph"><img src="img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$259</b>/mo</span></div>
+      <div class="bd"><h3>Semaglutide<sup>Rx</sup></h3><p class="cls">GLP-1 receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped from a U.S. 503A licensed pharmacy</li></ul>
+        <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a><a class="btn btn-line" href="product-semaglutide.html">Learn more</a></div></div></div>
+    <div class="prod"><div class="ph"><img src="img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /><span class="stock">Prescription required</span><span class="price">from<b>$329</b>/mo</span></div>
+      <div class="bd"><h3>Tirzepatide<sup>Rx</sup></h3><p class="cls">Dual GLP-1 + GIP receptor agonist</p><ul><li>Once-weekly injection</li><li>Dose set and adjusted by your provider</li><li>Shipped from a U.S. 503A licensed pharmacy</li></ul>
+        <div class="acts"><a class="btn btn-lime" href="#demo-assessment">Find my plan</a><a class="btn btn-line" href="product-tirzepatide.html">Learn more</a></div></div></div>
+    <div class="prod help dark"><span class="label" style="color:var(--sage-bright)">Not sure which fits?</span><h3>Let your labs and a provider <em class="ac">decide.</em></h3><p>A short assessment and a licensed provider's review decide whether GLP-1 treatment is right for you.</p><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+  <p class="note" style="margin-top:14px">Compounded medications are not reviewed or approved by the FDA. Product images are illustrations; your pharmacy label may look different. Prices load from the catalog.</p>
+</div></section>
+
+<section class="d black calc" id="calculator"><div class="wrap split">
+  <div>
+    <span class="label">Weight loss calculator</span>
+    <h2 style="margin-top:10px">See where you stand, and where <em class="ac">you could go.</em></h2>
+    <p class="lede">Check your BMI in seconds, then enter your weight and goal to see an estimated timeline.</p>
+    <div class="cta-row"><a class="btn btn-lime" href="weight-loss.html">See my weight loss projection <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="more" href="weight-loss.html">Explore weight loss <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <p class="note" style="margin-top:18px">Estimates are for education, not a promise of results. Individual results vary, and a licensed provider decides whether treatment is appropriate.</p>
+  </div>
+  <div class="bmi-mini dark">
+    <span class="label">30 second BMI check</span>
+    <h3>Know your number.</h3><p class="lead">Slide in your height and weight. A provider looks at your BMI together with your labs and health history.</p>
+    <div class="bmi-num"><b id="bmiVal">28.9</b><span id="bmiCat">Overweight</span></div>
+    <div class="scale"><i id="bmiPin"></i></div>
+    <div class="scale-l"><span>Under 18.5</span><span>18.5 to 24.9</span><span>25 to 29.9</span><span>30 and over</span></div>
+    <div class="field"><label>Height <b id="hOut">5'9"</b></label><input type="range" id="hIn" min="56" max="80" value="69" aria-label="Height" /></div>
+    <div class="field"><label>Weight <b id="wOut">196 lb</b></label><input type="range" id="wIn" min="90" max="400" value="196" aria-label="Weight" /></div>
+    <a class="more" href="weight-loss.html">Open the full BMI tool <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="note">BMI is a screening estimate, not a diagnosis. A licensed provider decides whether treatment is appropriate.</p>
+  </div>
+</div></section>
+
+<section class="how off" id="how"><div class="wrap">
+  <span class="label">How LifePact works</span>
+  <h2 style="margin-top:10px">Four steps. <em class="ac">One plan that's yours.</em></h2>
+  <div class="steps">
+    <div class="step"><span class="label">Step 1</span><h3>Take the online assessment</h3><p>A short intake about your goals, your history and how you feel day to day.</p>
+      <div class="mock"><div style="display:flex;justify-content:space-between;color:var(--muted)"><span>1 of 4</span><span>Assessment</span></div><div class="bar"><i></i></div><b>What brings you to LifePact?</b><div class="opt on">Lose weight</div><div class="opt">More energy</div><div class="opt">Balance hormones</div></div></div>
+    <div class="step"><span class="label">Step 2</span><h3>Get advanced labs</h3><p>Comprehensive testing shows what your hormones, biomarkers and metabolic health are really telling you.</p>
+      <div class="mock"><b>Your panel</b><div class="row"><span>Hormones</span><span>Included</span></div><div class="row"><span>Thyroid</span><span>Included</span></div><div class="row"><span>Inflammation</span><span>Included</span></div><div class="row"><span>Metabolic</span><span>Included</span></div></div></div>
+    <div class="step"><span class="label">Step 3</span><h3>Meet your provider</h3><p>A licensed provider reviews your results with you online and builds a plan around your biology.</p>
+      <div class="mock"><div class="msg">Your results are in. Let's walk through them together.</div><div class="msg me">Thanks. When can we talk?</div><div class="msg">I have time tomorrow morning.</div></div></div>
+    <div class="step"><span class="label">Step 4</span><h3>Start, then keep improving</h3><p>Your protocol ships to your door. Your portal keeps your plan, labs and care team in one place.</p>
+      <div class="mock pmock"><div class="scr"><span class="label">Your portal</span><b class="big">Week 6</b><div class="row"><span>Protocol</span><span>Active</span></div><div class="row"><span>Next check-in</span><span>Scheduled</span></div><div class="row"><span>Refill</span><span>On track</span></div></div></div></div>
+  </div>
+  <p class="note" style="margin-top:14px">Screens are illustrations. Real portal screenshots replace them once LifePact shares what patients see.</p>
+</div></section>
+
+<section class="sand" id="membership"><div class="wrap">
+  <span class="label">Membership</span>
+  <h2 style="margin-top:10px">Members get more, <em class="ac">and pay less.</em></h2>
+  <p class="lede">Pick the plan that matches your care. Membership includes your provider visits and a wellness advisor, and unlocks member pricing on every product. <span class="tbd">DRAFT PRICING, NOT FINAL</span></p>
+  <div class="plans"><div class="plan bold"><h3>Wellness, Peptides &amp; Weight Loss</h3><p class="price">$99<small>/mo</small></p><ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Member pricing on all products</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Provider visits and unlimited provider messaging support included</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Your own wellness advisor</span></li></ul></div><div class="plan bold"><h3>HRT</h3><p class="price">$189<small>/mo</small></p><ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Hormone medication included</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Required sync visits with your provider</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Provider messaging</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Your own wellness advisor</span></li></ul></div><div class="plan bold"><h3>HRT + Peptides</h3><p class="price">$239<small>/mo</small></p><ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>Everything in both plans</span></li></ul></div></div>
+  <div class="cmp-head"><h3>What members save</h3><a class="more" href="membership.html">See everything membership includes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="cmp"><div class="ci"><span>Tirzepatide 60 mg</span><b>$449<small>Member</small></b><i>Non-member $589</i></div><div class="ci"><span>Semaglutide 5 mg</span><b>$269<small>Member</small></b><i>Non-member $359</i></div><div class="ci"><span>BPC-157 15 mg</span><b>$229<small>Member</small></b><i>Non-member $299</i></div><div class="ci"><span>Follow-up bloodwork</span><b>$79<small>Member</small></b><i>Non-member $199</i></div></div>
+  <p class="note" style="margin-top:14px">HRT is available to members only. Prescription treatment requires a licensed provider's approval.</p>
+</div></section>
+
+<section class="d olive2" id="serve"><div class="wrap">
+  <span class="label">Who we serve</span>
+  <h2 style="margin-top:10px">Designed for people <em class="ac">who expect more.</em></h2>
+  <div class="serve">
+    <a class="aud w3" href="men.html"><img src="img/men.jpg" alt="A man running across a city street" loading="lazy" /><span class="label">For men</span><h3>Strength, drive and energy that last.</h3><span class="more">Explore for men <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="aud w3" href="women.html"><img src="img/women.jpg" alt="Women stretching together beside a lake" loading="lazy" /><span class="label">For women</span><h3>Feel like yourself at every stage.</h3><span class="more">Explore for women <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <div class="aud w2"><img src="img/perform.jpg" alt="A golfer playing out of a bunker" loading="lazy" /><h3>Athletes and high performers</h3><p>Push harder, recover faster, and stay mentally and physically locked in.</p></div>
+    <div class="aud w2"><img src="img/parents.jpg" alt="A woman standing in a sunlit forest" loading="lazy" /><h3>Parents and caregivers</h3><p>Restore your stamina, improve your sleep, and keep showing up for the people who depend on you.</p></div>
+    <div class="aud w2"><img src="img/work.jpg" alt="A person working on a laptop with a coffee" loading="lazy" /><h3>Entrepreneurs and professionals</h3><p>Boost your focus, stay resilient under pressure, and sustain the energy it takes to lead.</p></div>
+  </div>
+</div></section>
+
+<section class="off" id="team"><div class="wrap">
+  <span class="label">Your care team</span>
+  <h2 style="margin-top:10px">Care led by <em class="ac">licensed providers.</em></h2>
+  <p class="lede">Every protocol is reviewed and prescribed by a licensed medical provider. Your Wellness Advisor handles the logistics.</p>
+  <div class="team">
+    <div class="doc"><div class="av"></div><h3>Provider name <span class="tbd">PLACEHOLDER</span></h3><p>Credentials · Role at LifePact</p><div class="tags"><span>Hormone health</span></div></div>
+    <div class="doc"><div class="av"></div><h3>Provider name <span class="tbd">PLACEHOLDER</span></h3><p>Credentials · Role at LifePact</p><div class="tags"><span>Weight loss</span></div></div>
+    <div class="doc"><div class="av"></div><h3>Provider name <span class="tbd">PLACEHOLDER</span></h3><p>Credentials · Role at LifePact</p><div class="tags"><span>Peptide therapy</span></div></div>
+    <div class="doc"><div class="av"></div><h3>Advisor name <span class="tbd">PLACEHOLDER</span></h3><p>Wellness Advisor</p><div class="tags"><span>Your point of contact</span></div></div>
+  </div>
+  <p class="note" style="margin-top:14px">Placeholder cards. Real names, photos and credentials come from LifePact.</p>
+</div></section>
+
+<section class="d plum stories"><div class="wrap">
+  <div class="goals-head" style="margin-bottom:0">
+    <div><span class="label">Our community</span><h2 style="margin-top:10px">Real stories, <em class="ac">real answers.</em></h2></div>
+    <div class="rating"><span class="stars" aria-hidden="true">☆☆☆☆☆</span><span>Reviews coming soon</span><span class="tbd">NEEDS REAL REVIEWS</span></div>
+  </div>
+  <div class="tgrid">
+    <div class="member"><div class="mh"><div class="av">C</div><div><b>Cindy, 42</b><small>LifePact member</small></div></div><p>"I'm excited about LifePact. You're giving me much more to think about, and more knowledge than other companies that just say 'here's four recommendations, take these.' You explain the why, the science, the pros and cons. That helps."</p></div>
+    <div class="clip"><img src="a/t-doctor.jpg" alt="" loading="lazy" /><span>Our story</span></div>
+    <div class="member"><div class="mh"><div class="av">A</div><div><b>Anthony, 33</b><small>LifePact member</small></div></div><p>"This process has been eye opening. You've created a client-centric, efficient process. Thank you for putting my mind at ease, as well as my wife's. Excited to do business with your team. Night and day difference."</p></div>
+    <div class="clip"><img src="a/t-nature.jpg" alt="" loading="lazy" /><span>Our philosophy</span></div>
+  </div>
+  <p class="note" style="margin-top:14px">Experiences are individual and results vary. Prescription treatment requires a licensed provider's approval.</p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 style="text-align:center">Questions, <em class="ac">answered.</em></h2>
+  <div class="faq">
+    <details open><summary>What is LifePact?</summary><p>LifePact Health is a telehealth platform that provides access to personalized health optimization services such as hormone replacement therapy (HRT), peptide therapy, GLP-1 medications, and advanced diagnostic testing like blood work. All care is managed by licensed medical providers, with support from dedicated Wellness Advisors.</p></details>
+    <details><summary>How long does the full process take?</summary><p>Typically 7 to 12 business days from intake to treatment. Lab results generally take 3 to 5 days after your blood draw.</p></details>
+    <details><summary>Is LifePact covered by insurance?</summary><p>LifePact is a cash-pay service and does not bill insurance. Many services may qualify for HSA/FSA reimbursement, including blood work, provider consultations and prescribed medications. Check with your HSA/FSA provider for exact eligibility.</p></details>
+    <details><summary>What states does LifePact serve?</summary><p>LifePact Health provides services nationwide, subject to state-specific medical licensure and prescribing regulations.</p></details>
+  </div>
+  <p style="text-align:center;margin-top:26px"><a class="more" href="faq.html">See all questions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+</div></section>
+
+<section class="d brown" id="shop"><div class="wrap split">
+  <div class="photo tall"><video src="img/nmn.mp4" poster="img/nmn-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="NMN Elite bottle"></video></div>
+  <div>
+    <span class="label">Shop · no prescription needed</span>
+    <h2 style="margin-top:10px">NMN <em class="ac">Elite.</em></h2>
+    <p class="lede">500 mg pure NMN per capsule. Supports healthy NAD+ production.*</p>
+    <div class="cta-row"><a class="btn btn-white" href="supplements.html">Shop NMN Elite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <p class="note" style="margin-top:18px">*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+  </div>
+</div></section>
+
+<section class="cta-end"><div class="wrap">
+  <div class="banner dark">
+    <img src="img/group.jpg" alt="A grandmother baking with her granddaughter" loading="lazy" />
+    <div class="in"><h2>Make the pact with your <em class="ac">future self.</em></h2><p>The best version of you isn't out of reach. It just needs the right plan.</p>
+      <div class="btns"><a class="btn btn-lime" href="#demo-assessment">Find my plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="signup">
+    <div><span class="label">Not ready yet?</span><h3>Get LifePact updates by email or text.</h3><p>New research, new treatments and the occasional reminder. No pressure.</p></div>
+    <form class="sform" novalidate>
+      <input type="email" placeholder="Email address" aria-label="Email address" autocomplete="email" />
+      <input type="tel" placeholder="Mobile number (optional)" aria-label="Mobile number" autocomplete="tel" />
+      <button class="btn btn-white" type="submit">Keep me posted</button>
+      <p class="note">Draft only: this form does not send or save anything. <span class="tbd">CONSENT WORDING AND DESTINATION FROM LIFEPACT</span></p>
+    </form>
+  </div>
+  <div class="fgrid">
+    <div><img class="flogo" src="a/lifepact-wordmark.png" alt="LifePact" /><p style="max-width:34ch">Personalized care that hears you, supports you, and evolves with you.</p><a class="lseal" style="display:inline-block;margin-top:16px" href="https://www.legitscript.com/websites/?checker_keywords=lifepacthealth.com" target="_blank" rel="noopener" title="Verify LegitScript Approval for www.lifepacthealth.com"><img src="https://static.legitscript.com/seals/45686811.png" alt="Verify Approval for www.lifepacthealth.com" width="73" height="79" /></a></div>
+    <div><h4>Treatments</h4><ul><li><a href="weight-loss.html">Weight loss</a></li><li><a href="hormones.html">Hormone optimization</a></li><li><a href="peptides.html">Peptide therapy</a></li><li><a href="labs.html">Advanced labs</a></li><li><a href="supplements.html">NMN Elite</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="men.html">For men</a></li><li><a href="women.html">For women</a></li><li><a href="#demo-blog">Blog</a></li><li><a href="membership.html">Membership</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+    <div><h4>Support</h4><ul><li>Client portal</li><li>(202) 773-7744</li><li>info@lifepacthealth.com</li><li>Privacy Policy</li><li>Terms</li></ul></div>
+  </div>
+  <div class="fbig">
+    <ul class="badges"><li>HSA and FSA cards accepted</li><li>LegitScript Certified</li><li>U.S. 503A licensed pharmacies</li><li>Licensed medical providers</li></ul>
+    <img class="mono" src="a/lifepact-monogram.png" alt="" />
+  </div>
+  <div class="legal">
+    <p>LifePact Health is a telehealth platform. Prescription treatments require an evaluation by a licensed medical provider, who decides whether treatment is appropriate. Prescriptions are filled exclusively by U.S.-based 503A licensed pharmacies. Compounded medications are not reviewed or approved by the FDA.</p>
+    <p>*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease.</p>
+    <p>Content on this site is for education and is not medical advice. Individual results vary.</p>
+  </div>
+</div></footer>
+
+<div class="draftbar">Draft for review</div>
+<script src="site.js?5d38b597"></script>
+<script src="router.js?c63cb9ca"></script>
+</body>
+</html>
