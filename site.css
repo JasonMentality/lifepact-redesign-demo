@@ -338,6 +338,7 @@
   .tile.big img[src*="man-walk.jpg"] { object-position: 50% 62%; }
   .tile.big img[src*="woman-walk.jpg"], .split .photo img[src*="woman-walk.jpg"] { object-position: 50% 22%; }
   .banner img[src*="group.jpg"] { object-position: 50% 26%; }
+  .split .photo img[src*="lp-woman"] { object-position: 50% 30%; }
   @media (min-width: 961px) { .banner img[src*="group.jpg"] { left: auto; right: 0; width: 58%; object-position: 50% 30%; -webkit-mask-image: linear-gradient(to right, transparent 0, #000 40%); mask-image: linear-gradient(to right, transparent 0, #000 40%); } .banner:has(img[src*="group.jpg"]) { background: var(--forest-2); } .banner:has(img[src*="group.jpg"])::after { display: none; } }
   .tile .obj.photo img[src*="nmn-stone"] { object-position: 70% 45%; }
   .tile.big img[src*="gym.jpg"] { object-position: 40% 30%; } .tile.big img[src*="face.jpg"] { object-position: 50% 30%; }
