@@ -790,6 +790,12 @@
     .pc.v2 .pv { height: 150px; } .pbox > div { padding: 16px; } .sizes2 > * { padding: 9px 14px; font-size: .86rem; } }
   @media (prefers-reduced-motion: reduce) { .vid { display: none; } .stage .bg, .stage .bg.two, .pack, .pmq > div, .pend .bg { animation: none !important; } .pack { transform: rotate(-5deg); } }
 
+  .stage .bg, .pend .bg { filter: none; }
+  .stage::after { display: none; }
+  .stage .bg.two { display: none; }
+  .stage .bg { animation-name: tdrift; animation-duration: 22s; }
+  @keyframes tdrift { from { transform: scale(1) translate(-2%, -1%); } to { transform: scale(1.14) translate(3%, 2%); } }
+
   /* ---- the one top bar, same on every page ---- */
   .tb { background: #3f4634; color: #fff; height: 44px; padding: 0 14px; display: flex; align-items: center; justify-content: center; gap: 12px; font: 500 13.5px/1.2 Inter, system-ui, sans-serif; white-space: nowrap; }
   .tb a { background: #cfe59b; color: #000; border-radius: 999px; padding: 6px 14px; font-weight: 700; text-decoration: none; }
