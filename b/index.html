@@ -140,6 +140,7 @@
   .plan .price { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: 2.8rem; line-height: 1; margin: 12px 0 14px; letter-spacing: -.03em; }
   .plan .price i { font-style: normal; font-family: Inter, sans-serif; font-size: .9rem; font-weight: 500; color: #e7e8dd; letter-spacing: 0; }
   .plan ul { list-style: none; } .plan li { padding: 9px 0; border-top: 1px solid rgba(255,255,255,.22); font-size: .92rem; }
+  .plan .bill { font-size: .86rem; font-weight: 600; margin: 2px 0 10px; }
   .save { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
   .save div { border: 1.5px solid var(--olive); border-radius: 18px; padding: 16px; }
   .save span, .save em { display: block; font-size: .82rem; color: var(--muted); font-style: normal; }
@@ -224,7 +225,7 @@
   <div class="head"><h2>A weight loss plan built for you.</h2><div class="btns"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="../weight-loss.html">Is this right for me?</a></div></div>
   <div><h3 class="sub">GLP-1 treatments</h3>
   <div class="rail">
-    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="../img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /></div><div class="row"><h4>Semaglutide</h4><span class="from">members from <b>$259</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="../product-semaglutide.html">Learn more</a></div></div>
+    <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="../img/sema.jpg" alt="A vial labeled Semaglutide" loading="lazy" /></div><div class="row"><h4>Semaglutide</h4><span class="from">members from <b>$129.99</b>/mo</span></div><p>GLP-1 receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="../product-semaglutide.html">Learn more</a></div></div>
     <div class="gc"><div class="tags"><span class="rx">Rx</span><span>Once weekly</span></div><div class="pic"><img src="../img/tirz.jpg" alt="A vial labeled Tirzepatide" loading="lazy" /></div><div class="row"><h4>Tirzepatide</h4><span class="from">members from <b>$199</b>/mo</span></div><p>Dual GLP-1 + GIP receptor agonist</p><div class="acts"><a class="pill p-lime" href="#demo-assessment">Find my plan</a><a class="pill p-out" href="../product-tirzepatide.html">Learn more</a></div></div>
     <div class="gc bmi"><div class="tags"><span>30 second BMI check</span></div>
       <div class="num"><b id="bmiV">28.9</b><span id="bmiC">Overweight</span></div>
@@ -278,17 +279,17 @@
 <section class="sec" id="membership">
   <div class="hd"><h2>Members get more, <span>and pay less.</span></h2><a class="pill p-black" href="../membership.html">See membership</a></div>
   <div class="plans">
-    <div class="plan"><small>Wellness, Peptides &amp; Weight Loss</small><p class="price">$99<i>/mo</i></p><ul><li>Member pricing on all products</li><li>Provider visits and unlimited provider messaging support included</li><li>Your own wellness advisor</li></ul></div>
-    <div class="plan"><small>HRT</small><p class="price">$189<i>/mo</i></p><ul><li>Hormone medication included</li><li>Required sync visits with your provider</li><li>Provider messaging and a wellness advisor</li></ul></div>
-    <div class="plan"><small>HRT + Peptides</small><p class="price">$239<i>/mo</i></p><ul><li>Everything in both plans</li></ul></div>
+    <div class="plan"><small>Wellness, Peptides &amp; Weight Loss</small><p class="price">$99<i>/mo</i></p><p class="bill">Billed monthly, 6-month commitment</p><ul><li>Member pricing on all products</li><li>Provider visits and unlimited provider messaging support included</li><li>Your own wellness advisor</li></ul></div>
+    <div class="plan"><small>HRT</small><p class="price">$189<i>/mo</i></p><p class="bill">Billed every 3 months ($567)</p><ul><li>Hormone medication included</li><li>Required sync visits with your provider</li><li>Provider messaging and a wellness advisor</li></ul></div>
+    <div class="plan"><small>HRT + Peptides</small><p class="price">$239<i>/mo</i></p><p class="bill">Billed every 3 months ($717)</p><ul><li>Everything in both plans</li></ul></div>
   </div>
   <div class="save">
-    <div><span>Tirzepatide 60 mg</span><b>$449</b><em>Non-member $589</em></div>
-    <div><span>Semaglutide 5 mg</span><b>$269</b><em>Non-member $359</em></div>
-    <div><span>BPC-157 15 mg</span><b>$229</b><em>Non-member $299</em></div>
-    <div><span>Follow-up bloodwork</span><b>$79</b><em>Non-member $199</em></div>
+    <div><span>Tirzepatide 60 mg</span><b>$449</b><em>Non-member $599.99</em></div>
+    <div><span>Semaglutide 10 mg</span><b>$179.99</b><em>Non-member $249.99</em></div>
+    <div><span>BPC-157 15 mg</span><b>$159.99</b><em>Non-member $249.99</em></div>
+    <div><span>Sermorelin 15 mg</span><b>$199.99</b><em>Non-member $249.99</em></div>
   </div>
-  <p class="note">HRT is available to members only. <span class="tbd">DRAFT PRICING, NOT FINAL</span></p>
+  <p class="note">Member medication prices are per month, billed every 3 months. HRT is available to members only. <span class="tbd">DRAFT PRICING, NOT FINAL</span></p>
 </section>
 
 <div class="nmn"><img src="../img/s-nmn.jpg" alt="A bottle of LifePact NMN Elite capsules" loading="lazy" /><b>NMN Elite</b><span>LifePact's own daily supplement.</span><a class="pill p-black" href="#demo-supplements">Shop NMN Elite</a></div>

@@ -587,6 +587,7 @@
   .plan .ticks { margin-top: 18px; gap: 9px; font-size: .95rem; }
   .plan .btn { margin-top: auto; align-self: flex-start; }
   .plan .ticks + .btn { margin-top: 22px; }
+  .plan .bill { font-size: .88rem; font-weight: 600; margin: 4px 0 10px; }
   .cmp-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
   .cmp-head h3 { font-size: 1.2rem; }
   .cmp { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 14px; }
@@ -761,6 +762,7 @@
   .pbox { display: grid; grid-template-columns: 1.7fr 1fr; background: var(--tint); border-radius: 24px; margin: 18px 0 16px; overflow: hidden; }
   .pbox > div { padding: 18px 20px; } .pbox small { font-weight: 600; font-size: .82rem; } .pbox p { font-size: .95rem; margin: 2px 0; } .pbox .pm b { font-family: "Encode Sans Expanded", sans-serif; font-weight: 800; font-size: clamp(2.1rem, 3.6vw, 2.9rem); letter-spacing: -.03em; color: var(--deep); } .pbox .pm > span { font-size: .84rem; color: #33362c; }
   .pbox .pn { background: rgba(255,255,255,.6); display: flex; flex-direction: column; justify-content: center; } .pbox .pn p { font-size: 1.15rem; font-weight: 600; }
+  .pbox .pn > span { font-size: .8rem; color: #33362c; } .pbox .pn p.tbc { font-size: .92rem; }
   .pbox b.bump { animation: bump .35s ease; } @keyframes bump { 0% { transform: translateY(8px); opacity: .2; } }
   .pbox .pm b { display: inline-block; }
   .pinfo .btn { width: 100%; padding: 18px; font-size: 1.02rem; justify-content: center; } .pinfo .assure { font-size: .84rem; color: var(--muted); margin-top: 12px; }

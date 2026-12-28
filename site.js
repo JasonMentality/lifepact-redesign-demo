@@ -116,7 +116,7 @@
   if (box) box.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-checked", x === b));
-    document.querySelector("[data-mp]").textContent = b.dataset.m; document.querySelector("[data-np]").textContent = b.dataset.n;
+    [["mp", "m"], ["tp", "t"], ["np", "n"]].forEach(([k, d]) => { const el = document.querySelector(`[data-${k}]`); if (el) el.textContent = b.dataset[d]; });
     const p = document.querySelector(".pbox .pm b"); p.classList.remove("bump"); void p.offsetWidth; p.classList.add("bump");
   });
   // moving backgrounds: play only while on screen, never when the visitor asked for less motion
